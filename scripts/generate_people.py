@@ -12,8 +12,11 @@ def esc(value):return html.escape(str(value))
 def student_list(records):
     rows=[]
     for person in records:
-        details=' '.join(person[key] for key in ('degree','topic','detail') if person.get(key))
-        rows.append('<li><strong>'+esc(person['name'])+'</strong>'+(' — '+esc(details) if details else '')+'</li>')
+        details=' '.join(([str(person['year'])+'.'] if person.get('year') else []) + [person[key] for key in ('degree','topic','detail') if person.get(key)])
+        if person.get('source'):
+            details_html=esc(details)+' <a href="'+esc(person['source'])+'">Record</a>'
+        else: details_html=esc(details)
+        rows.append('<li><strong>'+esc(person['name'])+'</strong>'+(' — '+details_html if details else '')+'</li>')
     return '<ul class="resource-list">'+''.join(rows)+'</ul>'
 
 def update():
@@ -29,20 +32,22 @@ def update():
     body='<p class="eyebrow">People & research education</p><h1>Students & supervision</h1>'
     body+='<p class="lead">Research supervision in numerical analysis, applied mathematics and scientific computing.</p>'
     body+='<p>I coordinate the Semillero de Cálculo Científico at Universidad Nacional de Colombia, a student research group in scientific computing.</p>'
-    for key,title,anchor in [('phd_students','PhD Students','phd-students'),('masters_students',"Master’s Students",'masters-students'),('undergraduate_students','Undergraduate Students','undergraduate-students')]:
+    for key,title,anchor in [('phd_students','Current PhD Students','phd-students'),('masters_students',"Current Master’s Students",'masters-students'),('undergraduate_students','Current Undergraduate Students','undergraduate-students')]:
         body+='<section class="section" id="'+anchor+'"><h2>'+title+'</h2>'+student_list(data[key])+'</section>'
-    body+='<section class="section" id="former-students"><h2>Former Students</h2>'+student_list(data['former_students'])
-    body+='<details><summary>Historical supervision records ('+str(len(history))+')</summary>'
-    body+='<p class="muted">These records are preserved independently of the lists above. Dates follow the original archive; thesis and project descriptions have been translated into English.</p>'
+    body+='<section class="section" id="former-students"><h2>Former Students</h2>'
+    body+='<h3>Former PhD Students</h3>'+student_list(data['former_phd_students'])
+    body+='<h3>Former Undergraduate Students</h3>'+student_list(data['former_students']+[record for record in history if record['legacy_index']==9])
     for level in ['Undergraduate',"Master's in Mathematics","Master's in Applied Mathematics"]:
-        body+='<h3>'+esc(level)+'</h3><ul class="resource-list">'
+        title='Earlier Undergraduate Supervision' if level=='Undergraduate' else 'Former Students — '+level
+        body+='<details><summary>'+esc(title)+'</summary><ul class="resource-list">'
         for record in history:
-            if record['level']!=level:continue
+            if record['level']!=level or record['legacy_index']==9:continue
             detail=' '+record['detail'] if record.get('detail') else ''
-            body+='<li><span class="date">'+str(record['year'])+'</span> · <strong>'+esc(record['name'])+'</strong> — '+esc(record['topic']+detail)+'</li>'
-        body+='</ul>'
-    body+='<p><a href="https://sites.google.com/view/jgalvis/research/students">Original supervision archive</a></p></details></section>'
-    body+='<section class="section" id="beyond-research"><h2>Beyond Research</h2><p>Research-based educational initiatives that connect students with mathematical modeling and scientific simulation.</p>'
+            body+='<li><span class="date">'+str(record['year'])+'</span> · <strong>'+esc(record['name'])+'</strong> - '+esc(record['topic']+detail)+'</li>'
+        body+='</ul></details>'
+    body+='<p><a href="https://sites.google.com/view/jgalvis/research/students">Original supervision archive</a></p></section>'
+    body+='<section class="section" id="doctoral-research-collaborations"><h2>Doctoral Research Collaborations</h2>'+student_list(data['doctoral_research_collaborations'])+'</section>'
+    body+='<section class="section" id="beyond-research"><h2>Beyond Research Initiatives</h2><p>Research-based educational initiatives that connect students with mathematical modeling and scientific simulation.</p>'
     for initiative in data['beyond_research']:
         body+='<h3>'+esc(initiative['name'])+'</h3><p>In collaboration with '+esc(' and '.join(initiative['collaborators']))+'.</p>'
     body+='</section><p><a href="mailto:jcgalvisa@unal.edu.co">Research enquiries</a></p>'
