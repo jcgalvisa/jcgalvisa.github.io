@@ -2,11 +2,17 @@
 
 Personal academic website of Juan Carlos Galvis Arrieta. Source: Quarto `.qmd` pages. Production destination: https://jcgalvisa.github.io/.
 
+## Current publishing workflow: local Quarto build
+
+Quarto 1.11.10 is available locally at `C:\workspace\quarto-1.11.10\bin\quarto.cmd` (official portable distribution). Run `./scripts/build-local.ps1` in PowerShell to compile, validate and stage the generated HTML at the repository root. Commit and push with GitHub Desktop. GitHub Pages serves **main / root** directly; `.nojekyll` prevents Jekyll from replacing the generated pages with the README.
+
+The root `.html` files, `site_libs`, `search.json` and `sitemap.xml` are generated output. Edit the QMD/data sources and rebuild instead of editing those files. The optional server-side Quarto workflow remains manual; it is not required for this publishing route. Publishing the website has now been authorized by Juan.
+
 ## Local review
 
 Run `python scripts/preview.py --serve`, then open http://127.0.0.1:8000/. This dependency-free preview is available before Quarto is installed. Run `python scripts/check.py` to validate rendered internal links, anchors and image descriptions.
 
-For the native production build, install Quarto from https://quarto.org/docs/get-started/ and run `quarto render` or `quarto preview`. The Quarto build has not yet been validated on this computer. The Python preview and Quarto use the same content and stylesheet but different navigation shells.
+For the native production build, run `./scripts/build-local.ps1`; to preview with Quarto, run `C:\workspace\quarto-1.11.10\bin\quarto.cmd preview`. The native Quarto build and its internal links have been validated. The Python fallback and Quarto use the same content and stylesheet but different navigation shells.
 
 ## Content maintenance
 
@@ -14,7 +20,7 @@ See `AGENTS.md` for maintenance instructions and `PLAN.md` for release status. A
 
 ## Deployment
 
-The GitHub Actions workflow is manual-only. Do not run it until Juan has reviewed and authorized publication. Configure repository Settings → Pages → Source → GitHub Actions, then run the Publish website workflow after approval. No push or Google Sites modification has been performed during development.
+Use GitHub Pages **Deploy from a branch → main → / (root)** for the local-build route above. The optional GitHub Actions workflow is manual-only and uses a separate server-side build. Google Sites remains unchanged.
 
 ## Original repository content
 

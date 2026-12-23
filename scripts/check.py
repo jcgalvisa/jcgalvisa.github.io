@@ -3,8 +3,11 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 import sys
+import argparse
 
-ROOT = Path(__file__).resolve().parents[1] / "_site"
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1] / '_site')
+ROOT = parser.parse_args().root.resolve()
 
 
 class Page(HTMLParser):
@@ -27,7 +30,7 @@ class Page(HTMLParser):
 pages, errors, checked = {}, [], 0
 for file in ROOT.rglob("*.html"):
     # HTML resources may be include fragments, not navigable website pages.
-    if any(part in {"assets", "site_libs"} for part in file.relative_to(ROOT).parts):
+    if any(part in {"assets", "site_libs", "_site", ".quarto", ".git"} for part in file.relative_to(ROOT).parts):
         continue
     page = Page()
     page.feed(file.read_text(encoding="utf-8"))
