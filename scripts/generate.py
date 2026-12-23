@@ -49,5 +49,7 @@ description: Publications by Juan Galvis in multiscale methods, domain decomposi
     (ROOT/'publications.qmd').write_text(page,encoding='utf-8')
     from update_home import update
     update()
+    from generate_people import update as update_people
+    update_people()
     print(f'Generated {len(data)} publication records.')
 if __name__=='__main__':run()

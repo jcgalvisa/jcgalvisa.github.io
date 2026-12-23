@@ -18,6 +18,8 @@ For the native production build, run `./scripts/build-local.ps1`; to preview wit
 
 See `AGENTS.md` for maintenance instructions and `PLAN.md` for release status. Add bibliography entries to `data/publications.json` with source URLs and verified metadata; `python scripts/generate.py` regenerates the publication page and BibTeX. `data/legacy-links.json` and `legacy.qmd` preserve the outgoing links from Google Sites. Historical student records are clearly labeled.
 
+Homepage selections are explicitly curated in `data/selected-publications.json`; keep these focused on multiscale methods and domain decomposition. Approved student records and English translations of historical supervision are in `data/people.json`; `scripts/generate_people.py` builds the People page during rendering. Preserve `data/people-legacy.json` unchanged as the original archive. Keep unconfirmed supervision in private working drafts outside the repository.
+
 ## Deployment
 
 Use GitHub Pages **Deploy from a branch → main → / (root)** for the local-build route above. The optional GitHub Actions workflow is manual-only and uses a separate server-side build. Google Sites remains unchanged.

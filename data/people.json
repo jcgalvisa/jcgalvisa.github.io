@@ -1,0 +1,58 @@
+{
+  "phd_students": [
+    {"name": "Juan David Hernández Ramírez", "topic": "Generalized Multiscale Finite Element Methods, preconditioning, and floating-point arithmetic."},
+    {"name": "Jonhatan Castillo Barajas", "topic": "Hyperbolic conservation laws and a posteriori CFL stability bounds."}
+  ],
+  "masters_students": [
+    {"name": "Manuel Armando Alvarado Pinzón", "topic": "Ramsey models under uncertainty."},
+    {"name": "José Sebastián Naranjo Spadafora", "topic": "Surrogate networks and their applications."},
+    {"name": "Alejandro Enrique Aguilar Sánchez", "topic": "Bayesian data assimilation and ensemble Kalman filtering."},
+    {"name": "Luis Fernando Contreras Hernández", "topic": "Generalized Multiscale Finite Element Methods and exponential integrators for parabolic problems."},
+    {"name": "Jeisson Prieto", "degree": "Applied Mathematics."},
+    {"name": "Andrés Felipe Ortegón Villacorte", "degree": "Applied Mathematics."}
+  ],
+  "undergraduate_students": [
+    {"name": "Jhon Deivid Acosta Ruiz", "topic": "Mathematical modeling of microplastics and scientific computing."},
+    {"name": "César David Romero Mora", "degree": "Mathematics."},
+    {"name": "Juan David Camacho Vega", "degree": "Mathematics."},
+    {"name": "Manuel Del Valle"},
+    {"name": "Diego Alejandro Arévalo"}
+  ],
+  "former_students": [
+    {"name": "Nicolás Duque Molina", "topic": "Gaussian Splatting: Numerical Foundations and Performance Evaluation."},
+    {"name": "Sarah Daniella Coral Zúñiga", "detail": "Undergraduate student; graduated in November 2026."}
+  ],
+  "beyond_research": [
+    {"name": "Mathematical Modeling of Microplastics", "collaborators": ["Tom Montenegro-Johnson", "Panayiota Katsamba"]},
+    {"name": "Scientific Simulation with deal.II", "collaborators": ["Wolfgang Bangerth", "Carlos Galeano"]}
+  ],
+  "historical_records": [
+    {"legacy_index": 1, "level": "Undergraduate", "year": 2013, "name": "Fabio Andres Barreto Pinto", "topic": "Numerical solution of elliptic partial differential equations."},
+    {"legacy_index": 2, "level": "Undergraduate", "year": 2013, "name": "Jonathan David Galeano Vargas", "topic": "Numerical solution of parabolic partial differential equations: finite element methods for the Stokes and advection–diffusion equations."},
+    {"legacy_index": 3, "level": "Undergraduate", "year": 2013, "name": "Diego Fernando Rojas Pérez", "topic": "Mean field games."},
+    {"legacy_index": 4, "level": "Undergraduate", "year": 2014, "name": "Sebastián Huepo Beltrán", "topic": "The finite element method applied to the two-dimensional heat equation."},
+    {"legacy_index": 5, "level": "Undergraduate", "year": 2014, "name": "Juan Gabriel Garcia Osorio", "topic": "Simulation of fluid flow in porous media."},
+    {"legacy_index": 6, "level": "Undergraduate", "year": 2014, "name": "Daniel Felipe López García", "topic": "Numerical study of the wave equation."},
+    {"legacy_index": 7, "level": "Undergraduate", "year": 2014, "name": "Nelson Javier Rincon Navarro", "topic": "Studies of numerical methods for partial differential equations."},
+    {"legacy_index": 8, "level": "Undergraduate", "year": 2015, "name": "Oscar Alberto Rodríguez", "topic": "A review of numerical methods in finance.", "detail": "Best undergraduate project."},
+    {"legacy_index": 9, "level": "Undergraduate", "year": 2016, "name": "César David Romero Mora", "topic": "Finite Element Method applied to the analysis of the acoustic field in a fluid.", "detail": "Best undergraduate project."},
+    {"legacy_index": 10, "level": "Undergraduate", "year": 2017, "name": "Keith Yuan Patarroyo Tovar", "topic": "High Order Accurate DG Methods for Incompressible/Compressible Navier–Stokes Equations.", "detail": "UREP-C Programme, 2017."},
+    {"legacy_index": 11, "level": "Undergraduate", "year": 2017, "name": "Yeison Enrique Romero Corredor", "topic": "The Ritz method and applications."},
+    {"legacy_index": 12, "level": "Undergraduate", "year": 2018, "name": "Angie Lorena Mendez Llanos", "topic": "Models of plant leaf growth using finite elements."},
+    {"legacy_index": 13, "level": "Undergraduate", "year": 2018, "name": "Fabian Vicente Niño Rojas", "topic": "The finite element method and mass conservation properties."},
+    {"legacy_index": 14, "level": "Undergraduate", "year": 2019, "name": "Daniel Alfonzo Sanchez Vega", "topic": "Numerical solution of topology optimization problems."},
+    {"legacy_index": 15, "level": "Undergraduate", "year": 2022, "name": "Jhoan Sebastian Tenjo Garcia", "topic": "An introduction to topology optimization."},
+    {"legacy_index": 16, "level": "Undergraduate", "year": 2022, "name": "Juan Pablo Montano Diaz", "topic": "Internship at Banco de la República."},
+    {"legacy_index": 17, "level": "Undergraduate", "year": 2022, "name": "Juan Pablo Ortega Bermudez", "topic": "Topics in dynamical systems."},
+    {"legacy_index": 18, "level": "Undergraduate", "year": 2023, "name": "Edison David Serrano Cardenas", "topic": "Internship at TransMilenio."},
+    {"legacy_index": 19, "level": "Master's in Mathematics", "year": 2014, "name": "Leonardo Andres Poveda Cuevas", "topic": "Elliptic equations in high-contrast media and applications.", "detail": "Meritorious distinction."},
+    {"legacy_index": 20, "level": "Master's in Mathematics", "year": 2016, "name": "Luis Fernando Contreras Hernández", "topic": "On differential operators on fractal domains.", "detail": "Co-supervised with principal supervisor Milton Jara. Meritorious distinction."},
+    {"legacy_index": 21, "level": "Master's in Applied Mathematics", "year": 2016, "name": "Mario Andres Yandar Lobon", "topic": "Wave propagation and tsunami flooding: numerical analysis of a solution.", "detail": "Co-supervised with principal supervisor Rui Miguel Lage Ferreira."},
+    {"legacy_index": 22, "level": "Master's in Applied Mathematics", "year": 2016, "name": "Dairo Rocha Castellanos", "topic": "A boundary limit problem for magnetic insulation in a vacuum diode.", "detail": "Co-supervised with principal supervisor Alexander Sinitsyne."},
+    {"legacy_index": 23, "level": "Master's in Applied Mathematics", "year": 2017, "name": "Omar Andres Cuervo Fernandez", "topic": "Numerical solution of partial differential equations in random and heterogeneous media.", "detail": "Meritorious distinction requested in the original record."},
+    {"legacy_index": 24, "level": "Master's in Applied Mathematics", "year": 2018, "name": "Juan David Hernández Ramírez", "topic": "The finite element method for the reaction–diffusion equation in heterogeneous media."},
+    {"legacy_index": 25, "level": "Master's in Applied Mathematics", "year": 2019, "name": "Oscar Alberto Rodríguez Meléndez", "topic": "On the numerical solution of inverse problems.", "detail": "Co-supervisor: Marcos Capistran."},
+    {"legacy_index": 26, "level": "Master's in Applied Mathematics", "year": 2019, "name": "David St. Siervo", "topic": "Rational consumer choice in Riesz economies: a comparison with traditional modeling and comments from behavioral economics.", "detail": "Co-supervisor: Rafael Ahumada."},
+    {"legacy_index": 27, "level": "Master's in Applied Mathematics", "year": 2022, "name": "Rafael Ricardo Cubillos Ramirez", "topic": "Application of the finite element method to an aeroelasticity problem."}
+  ]
+}
