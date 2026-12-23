@@ -1,4 +1,25 @@
 # jcgalvisa.github.io
+
+Personal academic website of Juan Carlos Galvis Arrieta. Source: Quarto `.qmd` pages. Production destination: https://jcgalvisa.github.io/.
+
+## Local review
+
+Run `python scripts/preview.py --serve`, then open http://127.0.0.1:8000/. This dependency-free preview is available before Quarto is installed. Run `python scripts/check.py` to validate rendered internal links, anchors and image descriptions.
+
+For the native production build, install Quarto from https://quarto.org/docs/get-started/ and run `quarto render` or `quarto preview`. The Quarto build has not yet been validated on this computer. The Python preview and Quarto use the same content and stylesheet but different navigation shells.
+
+## Content maintenance
+
+See `AGENTS.md` for maintenance instructions and `PLAN.md` for release status. Add bibliography entries to `data/publications.json` with source URLs and verified metadata; `python scripts/generate.py` regenerates the publication page and BibTeX. `data/legacy-links.json` and `legacy.qmd` preserve the outgoing links from Google Sites. Historical student records are clearly labeled.
+
+## Deployment
+
+The GitHub Actions workflow is manual-only. Do not run it until Juan has reviewed and authorized publication. Configure repository Settings → Pages → Source → GitHub Actions, then run the Publish website workflow after approval. No push or Google Sites modification has been performed during development.
+
+## Original repository content
+
+The original README content is retained below.
+
 <a href="https://sites.google.com/view/jgalvis/home" class="button">UNAL web page.</a>
 
 

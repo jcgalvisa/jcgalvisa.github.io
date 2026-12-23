@@ -1,0 +1,44 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+  pre-render:
+    - python scripts/generate.py
+  resources:
+    - assets/
+    - data/
+    - robots.txt
+website:
+  title: Juan Galvis
+  site-url: https://jcgalvisa.github.io
+  description: Numerical analysis, multiscale methods and domain decomposition at Universidad Nacional de Colombia.
+  open-graph: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - research.qmd
+      - publications.qmd
+      - people.qmd
+      - teaching.qmd
+      - href: talks.qmd
+        text: Talks & Events
+      - software.qmd
+      - cv.qmd
+  page-footer:
+    left: Juan Carlos Galvis Arrieta · Universidad Nacional de Colombia
+    right:
+      - href: legacy.qmd
+        text: Links & archive
+format:
+  html:
+    theme: cosmo
+    css: assets/css/site.css
+    toc: false
+    html-math-method: mathjax
+    include-in-header: assets/site-head.html
+    include-after-body: assets/site-scripts.html
+    link-external-newwindow: false
+    page-layout: full
+lang: en

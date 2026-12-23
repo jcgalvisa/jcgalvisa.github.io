@@ -1,0 +1,46 @@
+---
+title: "People"
+description: "Research supervision and the Semillero de Cálculo Científico."
+---
+
+```{=html}
+<h1>People</h1>
+<p>Research supervision is an important part of my work in numerical analysis and applied mathematics. I coordinate the Semillero de Cálculo Científico at Universidad Nacional de Colombia.</p>
+<h2>Supervision archive</h2>
+<p>The following historical records are preserved from my original website. Dates and thesis titles follow that archive; this list does not describe current student status.</p>
+<h3>Estudiantes de pregrado</h3><ul>
+<li>2013: Fabio Andres Barreto Pinto: Solución numérica de ecuaciones diferenciales parciales elípticas.</li>
+<li>2013: Jonathan David Galeano Vargas: Solución numérica de ecuaciones diferenciales parciales parabólicas (Método de elementos finitos aplicado a las ecuaciones de Stokes y de Advección-Difusión).</li>
+<li>2013: Diego Fernando Rojas Pérez: Juegos de campo medio.</li>
+<li>2014: Sebastián Huepo Beltrán: El método de elementos finitos aplicado a la ecuación del calor en dos dimensiones.</li>
+<li>2014: Juan Gabriel Garcia Osorio: Simulación de flujo de fluidos en medios porosos.</li>
+<li>2014: Daniel Felipe López García: Estudio numérico de la ecuación de onda.</li>
+<li>2014: Nelson Javier Rincon Navarro: Estudios sobre métodos numéricos para EDP.</li>
+<li>2015: Oscar Alberto Rodríguez: Revisión de Algunos Métodos Numéricos en Finanzas (mejor trabajo de grado).</li>
+<li>2016: César David Romero Mora: Finite Element Method applied to the analysis of the acoustic field in a fluid (mejor trabajo de grado).</li>
+<li>2017: Keith Yuan Patarroyo Tovar: High Order Accurate DG Methods for Incompressible/Compressible Navier-Stokes Equations. PROGRAMA UREP-C - 2017.</li>
+<li>2017: Yeison Enrique Romero Corredor: El método de Ritz y aplicaciones.</li>
+<li>2018: Angie Lorena Mendez Llanos: Modelos de crecimiento de hojas de plantas usando elementos finitos.</li>
+<li>2018: Fabian Vicente Niño Rojas: Método de elementos finitos y propiedades de conservación de masa.</li>
+<li>2019: Daniel Alfonzo Sanchez Vega, Solución numérica de problemas de optimización topológica.</li>
+<li>2022: Jhoan Sebastian Tenjo Garcia, An introduction to topology optimization.</li>
+<li>2022: Juan Pablo Montano Diaz, Pasantía BANCO DE LA REPÚBLICA.</li>
+<li>2022: Juan Pablo Ortega Bermudez, Aspectos de sistemas dinámicos.</li>
+<li>2023: Edison David Serrano Cardenas, Pasantía en Transmilenio.</li>
+</ul>
+<h3>Estudiantes de Maestría en Matemáticas</h3><ul>
+<li>2014: Leonardo Andres Poveda Cuevas: Ecuaciones Elípticas en Medios de Alto Contraste y Aplicaciones (Distincion Meritoria).</li>
+<li>2016: Luis Fernando Contreras Hernandez (Co-orientador): Sobre Operadores Diferenciales en Dominios Fractales (Distincion Meritoria). Orientador: Profesor Milton Jara.</li>
+</ul>
+<h3>Estudiantes de Maestría en Matemáticas Aplicadas</h3><ul>
+<li>2016: Mario Andres Yandar Lobon (Co-Orientador): Propagación de olas e inundación por tsunami: análisis numérico de una solución. Orientador: Profesor Rui Miguel Lage Ferreira.</li>
+<li>2016: Dairo Rocha Castellanos (Co-Orientador): Problema Límite con Frontera para Aislamiento Magnético en un Diodo al Vacío. Orientador: Profesor Alexander Sinitsyne.</li>
+<li>2017: Omar Andres Cuervo Fernandez: Solución Numérica de Ecuaciones Diferenciales Parciales en Medios Aleatorios y Heterogéneos. Solicitud meritoria.</li>
+<li>2018: Juan David Hernandez Ramirez: Método de Elementos Finitos para la Ecuación Reacción-Difusión en Medios Heterogéneos.</li>
+<li>2019: Oscar Alberto Rodríguez Meléndez: Sobre la solución numérica de problemas inversos. Co-orientador: Profesor Marcos Capistran.</li>
+<li>2019: David St. Siervo: Elección racional del consumidor en Economías Riesz: Una comparación con la modelación tradicional y comentarios desde la economía comportamental. Co orientador: Profesor Rafael Ahumada.</li>
+<li>2022: Rafael Ricardo Cubillos Ramirez: Aplicación del método de elementos finitos en un problema de aeroelasticidad.</li>
+</ul>
+<p><a href="https://sites.google.com/view/jgalvis/research/students">Original supervision archive</a> · <a href="mailto:jcgalvisa@unal.edu.co">Research enquiries</a></p>
+```
+

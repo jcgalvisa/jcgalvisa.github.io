@@ -1,0 +1,8 @@
+---
+title: Software
+description: Public scientific computing and teaching repositories maintained by Juan Galvis.
+---
+
+```{=html}
+<p class="eyebrow">Reproducible computation</p><h1>Software & resources</h1><p class="lead">Public repositories for exploring mathematical methods and supporting scientific computing education.</p><section class="section"><h2>Multiscale methods</h2><h3><a href="https://github.com/jcgalvisa/GMsFEM">GMsFEM</a></h3><p>Examples and resources related to generalized multiscale finite element methods.</p><a href="https://jcgalvisa.github.io/GMsFEM/GMsFEM_Julia/gmsfemexplained.html">GMsFEM from scratch in Julia →</a></section><section class="section"><h2>Numerical analysis & teaching</h2><ul class="resource-list"><li><a href="https://github.com/jcgalvisa/AlgLinNum">AlgLinNum</a> — Numerical linear algebra.</li><li><a href="https://github.com/jcgalvisa/NA">NA</a> — Numerical analysis resources.</li><li><a href="https://github.com/jcgalvisa/JuliaTutorials">JuliaTutorials</a> — Julia learning resources.</li><li><a href="https://github.com/jcgalvisa/Tutorials">Tutorials</a> — Computational tutorials.</li><li><a href="https://github.com/jcgalvisa/UNBMathCCHub">UNBMathCCHub</a> — Mathematics and scientific computing resources.</li></ul></section><section class="section"><h2>Further projects</h2><ul class="resource-list"><li><a href="https://github.com/jcgalvisa/Deteccion_de_Anomalias_por_Rough_Paths">Detección de Anomalías por Rough Paths</a></li><li><a href="https://github.com/jcgalvisa/RAGLAB">RAGLAB</a></li><li><a href="https://github.com/jcgalvisa/CHATLAB">CHATLAB</a></li></ul><p><a href="https://github.com/jcgalvisa">Browse my GitHub profile →</a></p></section>
+```

@@ -1,0 +1,59 @@
+---
+title: "Curriculum vitae"
+description: "Academic appointments, education, research and distinctions of Juan Galvis."
+---
+
+```{=html}
+<h1>Curriculum vitae</h1>
+<p>Juan Carlos Galvis Arrieta is Professor of Mathematics at Universidad Nacional de Colombia, Bogotá. His work focuses on numerical analysis, multiscale methods and domain decomposition for partial differential equations.</p>
+
+<p><a class="button" href="assets/documents/CV.pdf">Download academic CV (PDF)</a></p>
+<h2>Academic appointments</h2>
+<table><thead><tr><th>Period</th><th>Appointment</th></tr></thead><tbody>
+<tr><td>January 2024–present</td><td>Full Professor, Universidad Nacional de Colombia, Bogotá</td></tr>
+<tr><td>August 2012–December 2023</td><td>Associate Professor, Universidad Nacional de Colombia, Bogotá</td></tr>
+<tr><td>September 2011–July 2012</td><td>Postdoctoral Research Associate, Texas A&amp;M University</td></tr>
+<tr><td>Fall 2008–Spring 2011</td><td>Visiting Assistant Professor, Texas A&amp;M University</td></tr>
+</tbody></table>
+```
+
+Research visits include KAUST (2013 and 2014), IMPA (2008) and Worcester Polytechnic Institute (2006).
+
+## Education
+
+- **PhD in Mathematics**, IMPA, Rio de Janeiro, Brazil, March 2008. Advisor: Marcus Sarkis.
+- **Master of Sciences in Applied Mathematics**, IMPA, April 2004.
+- **Bachelor in Mathematics**, Universidad de Cartagena, Colombia, June 2001.
+
+## Research and leadership
+
+Research interests include generalized multiscale finite element methods, spectral coarse spaces, domain decomposition preconditioners, conservative finite element methods, stochastic elliptic equations and flow in porous media.
+
+- Director, **Semillero de Cálculo Científico**, Universidad Nacional de Colombia.
+- Co-organizer, **30th International Conference on Domain Decomposition Methods (DD30)**, Bogotá, December 2026.
+- Research projects include **MiLNE** (2024–2026) and **Métodos numéricos para problemas elípticos con coeficientes heterogéneos** (2025–2027).
+
+## Selected distinctions
+
+- ScholarGPS Top Scholar, top 0.5% worldwide scholars, 2024.
+- Distinción de Investigación Meritoria, Facultad de Ciencias, Universidad Nacional de Colombia, 2023 and 2019.
+- Premio José Fernando Escobar, Sociedad Colombiana de Matemáticas, 2019.
+- TWAS Colombia Award, shared with Mauricio Velasco, 2016.
+- Honorable mention, Odelar Linhares Award, Brazil, 2008.
+
+## Editorial service
+
+- Advisory editor, **SeMA Journal**, since 2021.
+- Editor, **Composites: Mechanics, Computations, Applications**, since 2021.
+- Editor, **Boletín de Matemáticas**, since 2016.
+- Editor, **Revista Integración**, since 2018.
+- Editor in chief, **Revista Colombiana de Matemáticas**, 2016–2017.
+- Guest editor with Grigori Chapiro, special collection **Modeling Geological Carbon and Hydrogen Storage Systems**, *Discover Environment*, 2026.
+
+## Academic record
+
+See [Publications](publications.html), [People](people.html), [Teaching](teaching.html) and [Talks & Events](talks.html) for the corresponding records and resources.
+
+## Contact
+
+Departamento de Matemáticas, Universidad Nacional de Colombia, Bogotá. Building 405, office 336. [jcgalvisa@unal.edu.co](mailto:jcgalvisa@unal.edu.co).

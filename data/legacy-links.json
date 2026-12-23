@@ -1,0 +1,2070 @@
+{
+  "retrieved": "2026-12-22",
+  "note": "Exact outgoing destinations recovered from the author's Google Sites. not-verified means the retrieval tool could not access the destination; it does not prove the URL is broken.",
+  "links": [
+    {
+      "category": "home",
+      "label": "Matemáticas UN",
+      "url": "https://www.matematicas.unal.edu.co/",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "not-verified",
+      "source_link_id": 1
+    },
+    {
+      "category": "home",
+      "label": "Previous teaching",
+      "url": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 2
+    },
+    {
+      "category": "home",
+      "label": "Publications",
+      "url": "https://sites.google.com/view/jgalvis/research/publications",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 3
+    },
+    {
+      "category": "home",
+      "label": "GitHub",
+      "url": "https://jcgalvisa.github.io/",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 4
+    },
+    {
+      "category": "home",
+      "label": "ScholarGPS",
+      "url": "https://scholargps.com/scholars/23062643138691/juan-galvis",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "not-verified",
+      "source_link_id": 5
+    },
+    {
+      "category": "home",
+      "label": "Scholar",
+      "url": "https://scholar.google.com/citations?hl=en&user=lbfc2joAAAAJ",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "not-verified",
+      "source_link_id": 6
+    },
+    {
+      "category": "home",
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0001-8904-1877",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 7
+    },
+    {
+      "category": "home",
+      "label": "MathSciNet",
+      "url": "https://www.ams.org/mathscinet/mrcit/individual.html?mrauthid=817525",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "not-verified",
+      "source_link_id": 8
+    },
+    {
+      "category": "home",
+      "label": "Scopus",
+      "url": "https://www.scopus.com/authid/detail.url?authorId=36486484900&origin=resultslist&zone=",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "not-verified",
+      "source_link_id": 9
+    },
+    {
+      "category": "home",
+      "label": "Presentations",
+      "url": "https://sites.google.com/view/jgalvis/research/presentations",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 10
+    },
+    {
+      "category": "home",
+      "label": "Research Interests.",
+      "url": "https://sites.google.com/view/jgalvis/research/research-interests",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 11
+    },
+    {
+      "category": "home",
+      "label": "IMPA",
+      "url": "https://www.impa.br/",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 12
+    },
+    {
+      "category": "home",
+      "label": "Marcus Sarkis",
+      "url": "https://users.wpi.edu/~msarkis/",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 13
+    },
+    {
+      "category": "home",
+      "label": "IMPA.",
+      "url": "https://www.fluid.impa.br/",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "not-verified",
+      "source_link_id": 14
+    },
+    {
+      "category": "home",
+      "label": "U. de Cartagena",
+      "url": "https://www.unicartagena.edu.co/",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "not-verified",
+      "source_link_id": 15
+    },
+    {
+      "category": "home",
+      "label": "SeMA Journal: Bulletin of the Spanish Society of Applied Mathematics ",
+      "url": "https://www.springer.com/journal/40324",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 16
+    },
+    {
+      "category": "home",
+      "label": "Composites: Mechanics, Computations, Applications: An International Journal",
+      "url": "https://www.begellhouse.com/journals/composites-mechanics-computations-applications-an-international-journal/editorial.html",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 17
+    },
+    {
+      "category": "home",
+      "label": "Revista integración, temas de matemáticas",
+      "url": "https://revistas.uis.edu.co/index.php/revistaintegracion",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "not-verified",
+      "source_link_id": 18
+    },
+    {
+      "category": "home",
+      "label": "Boletín de matemáticas",
+      "url": "https://revistas.unal.edu.co/index.php/bolma",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 19
+    },
+    {
+      "category": "home",
+      "label": "U.N. Students",
+      "url": "https://sites.google.com/view/jgalvis/research/students",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 20
+    },
+    {
+      "category": "home",
+      "label": "RECOMMENDED free SOFTWARE",
+      "url": "https://workflowy.com/s/Swu.QrGVH41pNn",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 21
+    },
+    {
+      "category": "home",
+      "label": "DDM ",
+      "url": "https://www.ddm.org/",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 22
+    },
+    {
+      "category": "home",
+      "label": "Matematicas UNAL,",
+      "url": "https://sites.google.com/unal.edu.co/matematicas-unal",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 23
+    },
+    {
+      "category": "home",
+      "label": "scholar,",
+      "url": "https://scholar.google.com.co/citations?hl=en&mauthors=matematicas+sede+bogota&view_op=search_authors",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "not-verified",
+      "source_link_id": 24
+    },
+    {
+      "category": "home",
+      "label": "researchgate",
+      "url": "https://www.researchgate.net/institution/National_University_of_Colombia/department/Departamento_de_Matematicas_Bogota/stats",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 25
+    },
+    {
+      "category": "home",
+      "label": "A&M Numerical Analysis",
+      "url": "https://www.math.tamu.edu/research/numerical_analysis/",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 26
+    },
+    {
+      "category": "home",
+      "label": "A&M Mathematics",
+      "url": "https://www.math.tamu.edu/",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 27
+    },
+    {
+      "category": "home",
+      "label": "ISC",
+      "url": "https://www.isc.tamu.edu/",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 28
+    },
+    {
+      "category": "home",
+      "label": "IMPA,",
+      "url": "https://impa.br/",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 29
+    },
+    {
+      "category": "home",
+      "label": "Publicações do IMPA",
+      "url": "https://impa.br/publicacoes/",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 30
+    },
+    {
+      "category": "home",
+      "label": "Other links",
+      "url": "https://www.math.tamu.edu/~jugal/OL.html",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "not-verified",
+      "source_link_id": 31
+    },
+    {
+      "category": "home",
+      "label": "TeXworks",
+      "url": "https://tug.org/texworks/",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "not-verified",
+      "source_link_id": 32
+    },
+    {
+      "category": "home",
+      "label": "Yap tips",
+      "url": "https://www.math.vanderbilt.edu/~schectex/wincd/tips_yap.htm",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "not-verified",
+      "source_link_id": 33
+    },
+    {
+      "category": "home",
+      "label": "Detexify",
+      "url": "https://detexify.kirelabs.org/classify.html",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 34
+    },
+    {
+      "category": "home",
+      "label": "twiddla",
+      "url": "https://www.twiddla.com/",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 35
+    },
+    {
+      "category": "home",
+      "label": "Xournal",
+      "url": "https://xournal.sourceforge.net/",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 36
+    },
+    {
+      "category": "home",
+      "label": "Google scholar",
+      "url": "https://scholar.google.com/",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "not-verified",
+      "source_link_id": 37
+    },
+    {
+      "category": "home",
+      "label": "workflowy",
+      "url": "https://www.workflowy.com/",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "retrieved",
+      "source_link_id": 38
+    },
+    {
+      "category": "home",
+      "label": "Other links",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/ol",
+      "source": "https://sites.google.com/view/jgalvis/home",
+      "status": "not-verified",
+      "source_link_id": 39
+    },
+    {
+      "category": "publications",
+      "label": "A note on averaging prediction accuracy, Green's functions and other kernels,",
+      "url": "https://arxiv.org/abs/2111.08146",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 1
+    },
+    {
+      "category": "publications",
+      "label": "Multicontinuum homogenization. General theory and applications",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0021999124002298?via%3Dihub=",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 2
+    },
+    {
+      "category": "publications",
+      "label": "Robust domain decomposition methods for high-contrast multiscale problems on irregular domains with virtual element discretizations",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S002199912400158X",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 3
+    },
+    {
+      "category": "publications",
+      "label": "A second-order exponential integration constraint energy minimizing generalized multiscale method for parabolic problems",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0021999124000457",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 4
+    },
+    {
+      "category": "publications",
+      "label": "A geometric mean algorithm of symmetric positive definite matrices",
+      "url": "https://revistas.unal.edu.co/index.php/recolma/article/view/115858",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 5
+    },
+    {
+      "category": "publications",
+      "label": "Higher order derivatives of the adjugate matrix and the Jordan form",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0024379523003804",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 6
+    },
+    {
+      "category": "publications",
+      "label": "Modelling and simulation of brinicle formation",
+      "url": "https://royalsocietypublishing.org/doi/full/10.1098/rsos.230268",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 7
+    },
+    {
+      "category": "publications",
+      "label": "Towards a Modeling of the Impacts of Road Verge Management on the Pollination Service Using System Dynamics: A Case Study in France",
+      "url": "https://www.scirp.org/journal/paperinformation.aspx?paperid=125387",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 8
+    },
+    {
+      "category": "publications",
+      "label": "Parkinsonian gait patterns quantification from principal geodesic analysis",
+      "url": "https://link.springer.com/article/10.1007/s10044-022-01115-x",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 9
+    },
+    {
+      "category": "publications",
+      "label": "A foot and mouth disease ranking of risk using cattle transportation",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0284180",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 10
+    },
+    {
+      "category": "publications",
+      "label": "An exponential integration generalized multiscale finite element method for parabolic problems",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0021999123001092",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 11
+    },
+    {
+      "category": "publications",
+      "label": "Finite difference and finite element methods for partial differential equations on fractals",
+      "url": "https://revistas.uis.edu.co/index.php/revistaintegracion/article/view/13850",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 12
+    },
+    {
+      "category": "publications",
+      "label": "Gait Patterns Coded as Riemannian Mean Covariances to Support Parkinson’s Disease Diagnosis.",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-22419-5_1",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 13
+    },
+    {
+      "category": "publications",
+      "label": "A phase‐field porous media fracture model based on homogenization theory",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/zamm.202200088",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 14
+    },
+    {
+      "category": "publications",
+      "label": "Mathematical modelling of proton migration in Earth mantle",
+      "url": "https://www.mmnp-journal.org/component/article?access=doi&doi=10.1051%2Fmmnp%2F2022018",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 15
+    },
+    {
+      "category": "publications",
+      "label": "Natural Factor Based Solvers",
+      "url": "https://arxiv.org/abs/2106.05419",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 16
+    },
+    {
+      "category": "publications",
+      "label": "Fast multiscale contrast independent preconditioners for linear elastic topology optimization problems",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0377042720306579",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 17
+    },
+    {
+      "category": "publications",
+      "label": "On condition numbers of symmetric and nonsymmetric domain decomposition methods",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0024379520304730",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 18
+    },
+    {
+      "category": "publications",
+      "label": "On the conservation properties in multiple scale coupling and simulation for Darcy flow with hyperbolic-transport in complex flows",
+      "url": "https://epubs.siam.org/doi/10.1137/20M1320250",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 19
+    },
+    {
+      "category": "publications",
+      "label": "Numerical upscaling of the free boundary dam problem in multiscale high-contrast media.",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0377042719304406",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 20
+    },
+    {
+      "category": "publications",
+      "label": "A convergence analysis of Generalized Multiscale Finite Element Methods.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0021999119304802",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 21
+    },
+    {
+      "category": "publications",
+      "label": "Identification of Super-Spreaders of Foot-and-Mouth Disease in the cattle transportation network: The 2018 outbreak case in Cesar (Colombia),",
+      "url": "https://ieeexplore.ieee.org/document/8930765",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 22
+    },
+    {
+      "category": "publications",
+      "label": "On high-order conservative finite element methods,",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0898122117306685",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 23
+    },
+    {
+      "category": "publications",
+      "label": "Volume 75, Issue 6",
+      "url": "https://www.sciencedirect.com/science/journal/08981221/75/6",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 24
+    },
+    {
+      "category": "publications",
+      "label": "Elliptic Equations with High-Contrast Coefficients and an Application to Multi-Scale Finite Element Methods",
+      "url": "https://link.springer.com/article/10.1007/s40314-017-0431-3",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 25
+    },
+    {
+      "category": "publications",
+      "label": "Computational and Applied Mathematics,",
+      "url": "https://link.springer.com/journal/40314",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 26
+    },
+    {
+      "category": "publications",
+      "label": "Issue 2",
+      "url": "https://link.springer.com/journal/40314/37/2/page/1",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 27
+    },
+    {
+      "category": "publications",
+      "label": "Domain Decomposition Methods in Science and Engineering XXII",
+      "url": "https://link.springer.com/book/10.1007/978-3-319-18827-0",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 28
+    },
+    {
+      "category": "publications",
+      "label": "Delta shock wave for a 3 × 3 hyperbolic system of conservation laws",
+      "url": "https://link.springer.com/article/10.1007%2Fs00574-016-0138-x",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 29
+    },
+    {
+      "category": "publications",
+      "label": "Randomized Oversampling for Generalized Multiscale Finite Element Methods",
+      "url": "https://epubs.siam.org/doi/abs/10.1137/140988826",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 30
+    },
+    {
+      "category": "publications",
+      "label": "preprint",
+      "url": "https://arxiv.org/abs/1409.7114",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 31
+    },
+    {
+      "category": "publications",
+      "label": "A mass conservative generalized multiscale finite element method applied to two-phase flow in heterogeneous porous media",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0377042715005014",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 32
+    },
+    {
+      "category": "publications",
+      "label": "Asymptotic Expansions for High-Contrast Linear Elasticity",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0377042715001740",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 33
+    },
+    {
+      "category": "publications",
+      "label": "Journal of Computational and Applied Mathematics",
+      "url": "https://www.journals.elsevier.com/journal-of-computational-and-applied-mathematics/",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 34
+    },
+    {
+      "category": "publications",
+      "label": "A deluxe FETI-DP preconditioner for a composite finite element and DG method",
+      "url": "https://www.degruyter.com/view/j/cmam.2015.15.issue-4/cmam-2015-0025/cmam-2015-0025.xml?format=INT",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 35
+    },
+    {
+      "category": "publications",
+      "label": "10.1515/cmam-2015-0025",
+      "url": "https://dx.doi.org/10.1515/cmam-2015-0025",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 36
+    },
+    {
+      "category": "publications",
+      "label": "The analysis of FETI-DP preconditioner for full DG discretization of elliptic problem",
+      "url": "https://link.springer.com/article/10.1007/s00211-015-0705-x",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 37
+    },
+    {
+      "category": "publications",
+      "label": "Numerische Mathematik",
+      "url": "https://link.springer.com/journal/211",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 38
+    },
+    {
+      "category": "publications",
+      "label": "Global-Local Nonlinear Model Reduction for Flows in Heterogeneous Porous Media",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0045782514004046",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 39
+    },
+    {
+      "category": "publications",
+      "label": "preprint",
+      "url": "https://arxiv.org/abs/1407.0782",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 40
+    },
+    {
+      "category": "publications",
+      "label": "A Generalized Multiscale Finite Element Method for the Brinkman Equation",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0377042714005172",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 41
+    },
+    {
+      "category": "publications",
+      "label": "Volume 280",
+      "url": "https://www.sciencedirect.com/science/journal/03770427/280/supp/C",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 42
+    },
+    {
+      "category": "publications",
+      "label": "An iterative domaindecomposition method for free boundary problems with nonlinear fluxjump constraint",
+      "url": "https://link.springer.com/article/10.1007%2Fs40314-014-0173-4",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 43
+    },
+    {
+      "category": "publications",
+      "label": "Computational and Applied Mathematics",
+      "url": "https://link.springer.com/journal/40314",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 44
+    },
+    {
+      "category": "publications",
+      "label": "preprint",
+      "url": "https://arxiv.org/abs/1205.6429",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 45
+    },
+    {
+      "category": "publications",
+      "label": "num.example",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/research/mhd",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 46
+    },
+    {
+      "category": "publications",
+      "label": "Generalized Multiscale Finite Element Methods. Oversampling strategies",
+      "url": "https://www.dl.begellhouse.com/journals/61fd1b191cf7e96f%2Cforthcoming%2C7646.html",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 49
+    },
+    {
+      "category": "publications",
+      "label": "arxiv preprint",
+      "url": "https://arxiv.org/abs/1304.4888",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 50
+    },
+    {
+      "category": "publications",
+      "label": "Mixed FEM for second order elliptic problems on polygonal meshes with BEM-based spaces",
+      "url": "https://link.springer.com/chapter/10.1007%2F978-3-662-43880-0_37",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 54
+    },
+    {
+      "category": "publications",
+      "label": "Large-Scale Scientific Computing",
+      "url": "https://link.springer.com/book/10.1007/978-3-662-43880-0",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 55
+    },
+    {
+      "category": "publications",
+      "label": "Lecture Notes in Computer Science",
+      "url": "https://link.springer.com/bookseries/558",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 56
+    },
+    {
+      "category": "publications",
+      "label": "preprint",
+      "url": "https://arxiv.org/abs/1311.4509",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 58
+    },
+    {
+      "category": "publications",
+      "label": "A Multiscale Enrichment Procedure for Nonlinear Monotone Operators",
+      "url": "https://journals.cambridge.org/action/displayAbstract?aid=9201918&fromPage=online",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 59
+    },
+    {
+      "category": "publications",
+      "label": "Commun. Comput. Phys.",
+      "url": "https://www.global-sci.com/",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 61
+    },
+    {
+      "category": "publications",
+      "label": "arxiv preprint",
+      "url": "https://arxiv.org/abs/1304.5188",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 62
+    },
+    {
+      "category": "publications",
+      "label": "Multiscale domain decomposition preconditioners for anisotropichigh-contrast problems",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-642-35275-1_33",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 68
+    },
+    {
+      "category": "publications",
+      "label": "Domain Decomposition Methods in Science and Engineering XX",
+      "url": "https://link.springer.com/book/10.1007/978-3-642-35275-1",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 69
+    },
+    {
+      "category": "publications",
+      "label": "arxiv preprint",
+      "url": "https://arxiv.org/abs/1301.2866",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 73
+    },
+    {
+      "category": "publications",
+      "label": "A FETI-DP Preconditioner for a Composite Finite Element and Discontinuous Galerkin Method",
+      "url": "https://epubs.siam.org/doi/abs/10.1137/100796571",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 75
+    },
+    {
+      "category": "publications",
+      "label": "A systematic coarse-scale model reduction technique for parameter-dependent flows in highly heterogeneous media and itsapplications",
+      "url": "https://epubs.siam.org/doi/abs/10.1137/110853030",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 77
+    },
+    {
+      "category": "publications",
+      "label": "Regularity results for the ordinary product stochastic pressure equation",
+      "url": "https://epubs.siam.org/doi/abs/10.1137/110826904",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 79
+    },
+    {
+      "category": "publications",
+      "label": "IMPA",
+      "url": "https://www.impa.br/opencms/en/",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 80
+    },
+    {
+      "category": "publications",
+      "label": "Robust Solvers for Symmetric Positive Deﬁnite Operators and WeightedPoincare´ Inequalities",
+      "url": "https://rd.springer.com/chapter/10.1007/978-3-642-29843-1_4",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 88
+    },
+    {
+      "category": "publications",
+      "label": "Neumann-Neumann methods for a DG discretization of elliptic problems with discontinuous coefficients on geometrically nonconforming substructures",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/num.20678/abstract",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 90
+    },
+    {
+      "category": "publications",
+      "label": "Advances in Water Resources",
+      "url": "https://www.elsevier.com/wps/find/journaldescription.cws_home/422913/description",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 98
+    },
+    {
+      "category": "publications",
+      "label": "Domain Decomposition Methods in Science and Engineering XIX",
+      "url": "https://www.ddm.org/DD19/proceedings/numerik.mi.fu-berlin.de/DDM/DD19/",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 100
+    },
+    {
+      "category": "publications",
+      "label": "Domaindecomposition preconditioners for multiscale flows in high contrastmedia. Reduced dimension coarse spaces",
+      "url": "https://epubs.siam.org/doi/abs/10.1137/100790112",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 101
+    },
+    {
+      "category": "publications",
+      "label": "Sep-2010",
+      "url": "https://epubs.siam.org/dbt/most_downloaded.jsp?KEY=MMSUBT&Month=9&Year=2010&agg=md",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 102
+    },
+    {
+      "category": "publications",
+      "label": "Oct-2010",
+      "url": "https://epubs.siam.org/dbt/most_downloaded.jsp?KEY=MMSUBT&Month=10&Year=2010&agg=md",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 103
+    },
+    {
+      "category": "publications",
+      "label": "Nov-2010",
+      "url": "https://epubs.siam.org/dbt/most_downloaded.jsp?KEY=MMSUBT&Month=11&Year=2010&agg=md",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 104
+    },
+    {
+      "category": "publications",
+      "label": "Dic-2010",
+      "url": "https://scitation.aip.org/dbt/most_downloaded.jsp?KEY=MMSUBT&Month=12&Year=2010&agg=md",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 105
+    },
+    {
+      "category": "publications",
+      "label": "Jan-2011",
+      "url": "https://epubs.siam.org/mms/most_downloaded?month=1&year=2011",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 106
+    },
+    {
+      "category": "publications",
+      "label": "Feb-2011",
+      "url": "https://epubs.siam.org/mms/most_downloaded?month=2&year=2011",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 107
+    },
+    {
+      "category": "publications",
+      "label": "Apr-2012",
+      "url": "https://epubs.siam.org/mms/most_downloaded?month=4&year=2012",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 108
+    },
+    {
+      "category": "publications",
+      "label": "Domain Decomposition Preconditioners for MultiscaleFlows in High-Contrast Media",
+      "url": "https://epubs.siam.org/doi/abs/10.1137/090751190",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 109
+    },
+    {
+      "category": "publications",
+      "label": "Aug-2010",
+      "url": "https://epubs.siam.org/dbt/most_downloaded.jsp?KEY=MMSUBT&Month=8&Year=2010&agg=md",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 110
+    },
+    {
+      "category": "publications",
+      "label": "BDD and FETI Methods for Mortar Coupling of Stokes-Darcy Systems",
+      "url": "https://pjm.math.berkeley.edu/camcos/2010/5-1/index.xhtml",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 111
+    },
+    {
+      "category": "publications",
+      "label": "Preprint",
+      "url": "https://www.preprint.impa.br/Shadows/SERIE_A/2007/563.html",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 112
+    },
+    {
+      "category": "publications",
+      "label": "Approximating infinity-dimensional stochastic Darcy's equations without uniformellipticity",
+      "url": "https://epubs.siam.org/doi/abs/10.1137/080717924",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 113
+    },
+    {
+      "category": "publications",
+      "label": "Preprint",
+      "url": "https://www.preprint.impa.br/Shadows/SERIE_A/2008/587.html",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 114
+    },
+    {
+      "category": "publications",
+      "label": "Balancing domain decomposition methods for discontinuous Galerkin discretization",
+      "url": "https://www.preprint.impa.br/Shadows/SERIE_A/2006/480.html",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 115
+    },
+    {
+      "category": "publications",
+      "label": "BDDC Methods for discontinuous Galerkin discretization of elliptic problems",
+      "url": "https://www.sciencedirect.com/science?_acct=C000049198&_docanchor=&_fmt=&_ob=ArticleURL&_orig=search&_rdoc=1&_sort=d&_udi=B6WHX-4NB99DH-1&_urlVersion=0&_user=952835&_userid=952835&_version=1&md5=61d21a3a0fb6710dbeae450dd0716196&view=c",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 116
+    },
+    {
+      "category": "publications",
+      "label": "Journal of Complexity",
+      "url": "https://www.elsevier.com/wps/find/journaldescription.cws_home/622865/description",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 117
+    },
+    {
+      "category": "publications",
+      "label": "Non-matching mortar discretization analysis for the coupling Stokes-Darcy equations",
+      "url": "https://users.wpi.edu/~msarkis/papers/GS_07.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 118
+    },
+    {
+      "category": "publications",
+      "label": "Balancing domain decomposition methods for mortar coupling Stokes-Darcy systems",
+      "url": "https://cims.nyu.edu/dd16/proceedings/galvis_sarkis_mini_7.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 119
+    },
+    {
+      "category": "publications",
+      "label": "preprint",
+      "url": "https://isc.tamu.edu/resources/preprints/2012/2012-02.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 120
+    },
+    {
+      "category": "publications",
+      "label": "aquí",
+      "url": "https://www.impa.br/opencms/pt/biblioteca/cbm/28CBM/28CBM_10.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 121
+    },
+    {
+      "category": "publications",
+      "label": "Publicações do IMPA",
+      "url": "https://www.impa.br/opencms/pt/biblioteca/biblioteca_colecoes",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 122
+    },
+    {
+      "category": "publications",
+      "label": "aquí",
+      "url": "https://www.impa.br/opencms/pt/biblioteca/cbm/27CBM/27CBM_12.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 123
+    },
+    {
+      "category": "publications",
+      "label": "Instituto Nacional de Matemática Pura e Aplicada-IMPA",
+      "url": "https://www.impa.br/",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 124
+    },
+    {
+      "category": "publications",
+      "label": "Some numericall studies of oscillating chemicalreactions using discontinuous finite elements",
+      "url": "https://www.medellin.unal.edu.co/~revistafc/images/docs/Julio_Diciembre_2014/art4reaccionespgm.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 47
+    },
+    {
+      "category": "publications",
+      "label": "Revista de la Facultad de Ciencias de la Universidad Nacional de Colombia",
+      "url": "https://www.medellin.unal.edu.co/~revistafc/",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 48
+    },
+    {
+      "category": "publications",
+      "label": "Multiscale Empirical Interpolation for Solving Nonlinear PDEs",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0021999114005452",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 51
+    },
+    {
+      "category": "publications",
+      "label": "Journal of Computational Physics",
+      "url": "https://www.journals.elsevier.com/journal-of-computational-physics/",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 52
+    },
+    {
+      "category": "publications",
+      "label": "Volume 278",
+      "url": "https://www.sciencedirect.com/science/journal/00219991/278/supp/C",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 53
+    },
+    {
+      "category": "publications",
+      "label": "Delta Shock Wave for the Suliciu Relaxation System",
+      "url": "https://www.hindawi.com/journals/amp/2014/354349/",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "retrieved",
+      "source_link_id": 57
+    },
+    {
+      "category": "publications",
+      "label": "Generalized Multiscale Finite Element Methods. Nonlinear Elliptic Equations",
+      "url": "https://www.global-sci.com/readabs.php?issue=3&page=733&ppage=755&vol=15&year=2014",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 60
+    },
+    {
+      "category": "publications",
+      "label": "illustration",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/research/Iilustration-of-expansion",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 63
+    },
+    {
+      "category": "publications",
+      "label": "Math. Models Methods Appl. Sci. 24, 465 (2014)",
+      "url": "https://www.worldscientific.com/doi/abs/10.1142/S0218202513500565",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 64
+    },
+    {
+      "category": "publications",
+      "label": "Journal of Computational and Applied Mathematics",
+      "url": "https://www.sciencedirect.com/science/journal/03770427",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 65
+    },
+    {
+      "category": "publications",
+      "label": "Volume 260",
+      "url": "https://www.sciencedirect.com/science/journal/03770427/260/supp/C",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 66
+    },
+    {
+      "category": "publications",
+      "label": "Ensemble Level Multiscale Finite Element and Preconditioner for Channelized Systems and Applications",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0377042713003038",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 67
+    },
+    {
+      "category": "publications",
+      "label": "Generalized Multiscale Finite Element Method. Symmetric Interior Penalty Coupling",
+      "url": "https://www.sciencedirect.com/science/article/pii/S002199911300510X",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 70
+    },
+    {
+      "category": "publications",
+      "label": "Volume 255",
+      "url": "https://www.sciencedirect.com/science/journal/00219991/255/supp/C",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 71
+    },
+    {
+      "category": "publications",
+      "label": "Generalized Multiscale Finite Element Methods (GMsFEM)",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0021999113003392",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 72
+    },
+    {
+      "category": "publications",
+      "label": "ISC preprint.",
+      "url": "https://www.isc.tamu.edu/publications-reports/technical_reports/2012/ISC-Preprint-2012-04.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 74
+    },
+    {
+      "category": "publications",
+      "label": "F. Thomines",
+      "url": "https://www-roc.inria.fr/micmac/spip.php?rubrique131=",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 76
+    },
+    {
+      "category": "publications",
+      "label": "Robust two-level domain decomposition preconditioners for high-contrast anisotropic flows in multiscale media",
+      "url": "https://www.degruyter.com/view/j/cmam.2012.12.issue-4/cmam-2012-0031/cmam-2012-0031.xml?format=INT",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 78
+    },
+    {
+      "category": "publications",
+      "label": "preprint",
+      "url": "https://www.preprint.impa.br/Shadows/SERIE_A/2011/692.html",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 81
+    },
+    {
+      "category": "publications",
+      "label": ".pdf-version_1",
+      "url": "https://www.preprint.impa.br/FullText/Galvis__Tue_Mar__8_04_02_36_BRST_2011.html/Regularity_TR_IMPA.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 82
+    },
+    {
+      "category": "publications",
+      "label": "E. Gildin",
+      "url": "https://www.pe.tamu.edu/gildin/index.html",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 83
+    },
+    {
+      "category": "publications",
+      "label": "Local-global multiscale model reduction for flows in highly heterogeneous media",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0021999112004160",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 84
+    },
+    {
+      "category": "publications",
+      "label": "Robust multiscale domain decomposition method for nonlinear flows in highly heterogeneous media",
+      "url": "https://www.global-sci.org/nmtma/readabs.php?doc=359&no=3&ppage=383&vol=5&year=2012",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 85
+    },
+    {
+      "category": "publications",
+      "label": "Isc preprint",
+      "url": "https://isc.tamu.edu/publications-reports/technical_reports/2011/ISC-Preprint-2011-04.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 86
+    },
+    {
+      "category": "publications",
+      "label": "J. Willems",
+      "url": "https://people.ricam.oeaw.ac.at/j.willems/",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 87
+    },
+    {
+      "category": "publications",
+      "label": "preprint. from J. Willems site",
+      "url": "https://people.ricam.oeaw.ac.at/j.willems/publications_files/LSSC_Sozopol_11.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 89
+    },
+    {
+      "category": "publications",
+      "label": "Robust domain decomposition preconditioners for abstract symmetric positive definite bilinear forms",
+      "url": "https://www.esaim-m2an.org/action/displayAbstract?aid=8497143&fromPage=online",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 91
+    },
+    {
+      "category": "publications",
+      "label": "ESAIM: Mathematical Modelling and Numerical Analysis",
+      "url": "https://www.esaim-m2an.org/action/displayJournal?jid=MZA",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 92
+    },
+    {
+      "category": "publications",
+      "label": "Ricam Report",
+      "url": "https://www.ricam.oeaw.ac.at/publications/reports/",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 93
+    },
+    {
+      "category": "publications",
+      "label": ".pdf",
+      "url": "https://people.ricam.oeaw.ac.at/j.willems/publications_files/StableDecomposition.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 94
+    },
+    {
+      "category": "publications",
+      "label": "Coarse-Grid Multiscale Model Reduction Techniques for Flows in Heterogeneous Media and Applications",
+      "url": "https://www.springerlink.com/content/h36w2842776v3829/",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 95
+    },
+    {
+      "category": "publications",
+      "label": "Numerical Analysis of Multiscale Problems",
+      "url": "https://www.springer.com/mathematics/computational%2Bscience%2B%26%2Bengineering/book/978-3-642-22060-9",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 96
+    },
+    {
+      "category": "publications",
+      "label": "A note on variational multiscale methods for high-contrast heterogeneous flows with rough source terms",
+      "url": "https://www.sciencedirect.com/science/article/pii/S030917081000240X",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 97
+    },
+    {
+      "category": "publications",
+      "label": "Multiscale finite element methods for high-contrast problems using local spectral basis functions",
+      "url": "https://www.sciencedirect.com/science?_acct=C000049198&_coverDate=02%2F20%2F2011&_docanchor=&_fmt=high&_ob=ArticleURL&_orig=gateway&_origin=gateway&_rdoc=1&_sort=d&_udi=B6WHY-51H70BD-1&_urlVersion=0&_user=952835&_userid=952835&_version=1&md5=b7f6cb675c0b3ce841612ae8cc2f6f3e&searchtype=a&view=c",
+      "source": "https://sites.google.com/view/jgalvis/research/publications",
+      "status": "not-verified",
+      "source_link_id": 99
+    },
+    {
+      "category": "presentations",
+      "label": "XV Congress 2022 GAFEVOL",
+      "url": "https://sites.google.com/view/gafevol2022/home/",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 1
+    },
+    {
+      "category": "presentations",
+      "label": "XXIII Simposio Internacional de Métodos Matemáticos Aplicados a las Ciencias (XXIII SIMMAC),",
+      "url": "https://simmac.ucr.ac.cr/index.php/es/",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 2
+    },
+    {
+      "category": "presentations",
+      "label": "https://www.math.cuhk.edu.hk/conference/dd26/?Conference-Home",
+      "url": "https://www.math.cuhk.edu.hk/conference/dd26/?Conference-Home=",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 3
+    },
+    {
+      "category": "presentations",
+      "label": "Introducción a los métodos de descomposición de dominios",
+      "url": "https://drive.google.com/file/d/1SiyWFAalifU65wpI8BKC8aabMYOWibkl/view?usp=sharing",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 4
+    },
+    {
+      "category": "presentations",
+      "label": "Elementos finitos conservativos de alto orden",
+      "url": "https://drive.google.com/file/d/1Us5v23mIkInYd4-xZXXIzrZmCItKIZ7E/view?usp=sharing",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 5
+    },
+    {
+      "category": "presentations",
+      "label": "Introducción a los métodos de descomposición de dominios",
+      "url": "https://drive.google.com/file/d/1KGC042d88ErDHVVuNAWEQBtE8hTUmXo8/view?usp=sharing",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 6
+    },
+    {
+      "category": "presentations",
+      "label": "Introducción al calculo numérico de ecuaciones diferenciales parciales",
+      "url": "https://drive.google.com/file/d/1Aontn7MNEW_EK2FG9-b7QdI5rK8t-Fz_/view?usp=sharing",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 7
+    },
+    {
+      "category": "presentations",
+      "label": "Overlapping methods for high-contrast multiscale problems",
+      "url": "https://www.dropbox.com/s/dmrq6gbtmgip7ru/EMED2017.pdf?dl=0",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 8
+    },
+    {
+      "category": "presentations",
+      "label": "A mass conservative generalized MsFEM for two-phase flow in heterogeneous porous media",
+      "url": "https://www.dropbox.com/s/guxdjeqn4m9l88h/IGWC2017.pdf?dl=0",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 9
+    },
+    {
+      "category": "presentations",
+      "label": "High-contrast problems, High-order approximation and local conservation",
+      "url": "https://www.dropbox.com/s/3obxkc2i7lm74yl/mcafv2.pdf?dl=0",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 10
+    },
+    {
+      "category": "presentations",
+      "label": "Inaugural talk at EMALCA",
+      "url": "https://www.dropbox.com/s/zxvujh8kwzp5vye/Emalca2017pl3.pdf?dl=0",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 11
+    },
+    {
+      "category": "presentations",
+      "label": "Invited Pleary Talk at Colombian Congress of Mathematics",
+      "url": "https://www.dropbox.com/s/dsd1cay7r1gh37n/ccm2017pl.pdf?dl=0",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 12
+    },
+    {
+      "category": "presentations",
+      "label": "On high-order finite volume methods",
+      "url": "https://www.dropbox.com/s/pioqjsg2mlt9t0z/dd24fv.pdf?dl=0",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 13
+    },
+    {
+      "category": "presentations",
+      "label": "Overlapping method for high-contrast multiscale problems",
+      "url": "https://www.dropbox.com/s/ryu403174xtc8nk/dd24plenaryFINAL.pdf?dl=0",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 14
+    },
+    {
+      "category": "presentations",
+      "label": "Multiscale discretizations and iterative methods for high-contrast elliptic problems",
+      "url": "https://www.dropbox.com/s/5k4lsv44smh6pop/campinas2016.pdf?dl=0",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 15
+    },
+    {
+      "category": "presentations",
+      "label": "On high-order finite volume method",
+      "url": "https://www.dropbox.com/s/b9g25xwrx399hai/ICSCA2016_v2.pdf?dl=0",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 16
+    },
+    {
+      "category": "presentations",
+      "label": "Asymptotic expansions for high contrast problems",
+      "url": "https://www.dropbox.com/s/qir9oy6pnmefmf6/CCMAE.pdf?dl=0",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 17
+    },
+    {
+      "category": "presentations",
+      "label": "Recent results in the approximation of High-contrast problems",
+      "url": "https://www.dropbox.com/s/9n4k2294z7lsnts/CCMHC.pdf?dl=0",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 18
+    },
+    {
+      "category": "presentations",
+      "label": "Aproximación Numerica de Problemas Multiescala",
+      "url": "https://dl.dropbox.com/s/qjjncqh26w71zi1/blank.pdf.pdf?dl=0",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 19
+    },
+    {
+      "category": "presentations",
+      "label": "On elliptic equations with log-normal coefficients",
+      "url": "https://dl.dropbox.com/s/uvwasbqqxqgobus/UdA.pdf?dl=0",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 20
+    },
+    {
+      "category": "presentations",
+      "label": "Regularity results for the ordinary product stochastic pressure equation",
+      "url": "https://dl.dropbox.com/s/9d2kvpoqkvbo887/Icami2013.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 21
+    },
+    {
+      "category": "presentations",
+      "label": "Generalized multiscale finite element methods (GMsFEM)",
+      "url": "https://dl.dropbox.com/s/bqy6of6hp86b27a/Icami2013.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 22
+    },
+    {
+      "category": "presentations",
+      "label": "Métodos tipo \"divide y vencerás'' para la aproximación numérica de soluciones de EDPs",
+      "url": "https://dl.dropbox.com/s/l8fc061yucs89ev/ColoquioUnal2012.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 23
+    },
+    {
+      "category": "presentations",
+      "label": "Domain decomposition preconditioners for high-contrast multiscale problems",
+      "url": "https://dl.dropbox.com/s/mv6vaefj7osdmjn/DD21_2.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 24
+    },
+    {
+      "category": "presentations",
+      "label": "Spectral multiresolution AMG",
+      "url": "https://dl.dropbox.com/s/t7dnc5qqtqwogpx/MGHCCDD21.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 25
+    },
+    {
+      "category": "presentations",
+      "label": "Domain decomposition and multiscale methods for high contrast elliptic equations",
+      "url": "https://dl.dropbox.com/s/4owy7nqdwsmjssx/DD21_3v3.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 26
+    },
+    {
+      "category": "presentations",
+      "label": "Regularity for stochastic coeffient elliptic problems",
+      "url": "https://www.dropbox.com/s/m6ta485mp5gbf2p/ChaosFEMtxpde.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 27
+    },
+    {
+      "category": "presentations",
+      "label": "A systematic coarse-scale model reduction technique for parameter-dependent flows in highly heterogeneous media",
+      "url": "https://www.dropbox.com/s/eeglr5bf8g7r6x7/Rodeo2012.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 28
+    },
+    {
+      "category": "presentations",
+      "label": "Multiscale methods for high-contrast problems using local spectral basis functions",
+      "url": "https://www.dropbox.com/s/be7u5pid43ka5r6/JMM_Boston2011.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 29
+    },
+    {
+      "category": "presentations",
+      "label": "Robust Multiscale Solvers for Stokes/Darcy Coupling",
+      "url": "https://www.dropbox.com/s/6ouftp9wl3f5wc2/SIAMGS11.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 30
+    },
+    {
+      "category": "presentations",
+      "label": "Multilevel Model Reduction Approaches for Flows in Multiscale Porous Media",
+      "url": "https://www.dropbox.com/s/4rrodgeno5ipfws/MGHCC.pdf?m=",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 31
+    },
+    {
+      "category": "presentations",
+      "label": "Regularity for stochastic coefficient elliptic problems",
+      "url": "https://www.dropbox.com/s/67jz7p8qt3vl5cs/ChaosFEM.pdf?m=",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 32
+    },
+    {
+      "category": "presentations",
+      "label": "Multiscale model reduction for flows in hihg-contrast media",
+      "url": "https://www.dropbox.com/s/t87vwbkcta1e4fo/poster_uq.pdf?m=",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 33
+    },
+    {
+      "category": "presentations",
+      "label": "IAMCS Workshop in Large-Scale Inverse Problems and Uncertainty Quantification",
+      "url": "https://isc.tamu.edu/events/inverseuq/inverseuq.html/view",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 34
+    },
+    {
+      "category": "presentations",
+      "label": "Spectrally Constructed Coarse Spaces",
+      "url": "https://www.dropbox.com/s/8mzjabuaqptp2mx/DD20HCC.pdf?m=",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 35
+    },
+    {
+      "category": "presentations",
+      "label": "20th International Conference on Domain Decomposition Methods",
+      "url": "https://ccom.ucsd.edu/~dd20/",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 36
+    },
+    {
+      "category": "presentations",
+      "label": "Domain Decomposition for High-Contrast Problems",
+      "url": "https://www.dropbox.com/s/s5xg2ftz90du77w/nahcc.pdf?m=",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "retrieved",
+      "source_link_id": 37
+    },
+    {
+      "category": "presentations",
+      "label": "A weighted Poincare inequality and applications to Domain Decomposition",
+      "url": "https://www.math.tamu.edu/~jugal/Lunch10.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 38
+    },
+    {
+      "category": "presentations",
+      "label": "FETI Methods for Mortar Coupling of Stokes-Darcy Systems",
+      "url": "https://www.math.tamu.edu/~jugal/galvisSIAMAN10.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 39
+    },
+    {
+      "category": "presentations",
+      "label": "Multiscale Simulation Techniques for High-Contrast Subsurface Flows",
+      "url": "https://www.math.tamu.edu/~jugal/2c-galvis.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 40
+    },
+    {
+      "category": "presentations",
+      "label": "Wiener-Chaos finite element methods for the approximation of infinite-dimensional stochastic elliptic equations",
+      "url": "https://www.math.tamu.edu/~jugal/ChaosFEMlsu.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 41
+    },
+    {
+      "category": "presentations",
+      "label": "Numerical homogenization for high-contrast elliptic problems using local spectral basis functions",
+      "url": "https://www.math.tamu.edu/~jugal/txpde10.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 42
+    },
+    {
+      "category": "presentations",
+      "label": "Domain decomposition preconditioners for multiscale flows inhigh contrast media",
+      "url": "https://www.math.tamu.edu/~jugal/poster_iterpore.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 43
+    },
+    {
+      "category": "presentations",
+      "label": "Domain decomposition preconditioners for multiscale flows in high contrast media",
+      "url": "https://www.math.tamu.edu/~jugal/rodeo10.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 44
+    },
+    {
+      "category": "presentations",
+      "label": "Coarse spaces for high-contrast multiscale problems",
+      "url": "https://www.math.tamu.edu/~jugal/kaust_10.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 45
+    },
+    {
+      "category": "presentations",
+      "label": "FETI and FETI-DP for Darcy-Mortar-Stokes systems",
+      "url": "https://www.math.tamu.edu/~jugal/SIAMPDE2.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 46
+    },
+    {
+      "category": "presentations",
+      "label": "Chaos finite elements",
+      "url": "https://www.math.tamu.edu/~jugal/lunch2009.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 47
+    },
+    {
+      "category": "presentations",
+      "label": "FETI for Darcy-Mortar-Stokes systems",
+      "url": "https://www.math.tamu.edu/~jugal/DD19_FETIStokesDarcySHORT.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 48
+    },
+    {
+      "category": "presentations",
+      "label": "Multiscale finite element methods for high-contrast problems",
+      "url": "https://www.math.tamu.edu/~jugal/galvis_zhangjiajie09.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 49
+    },
+    {
+      "category": "presentations",
+      "label": "Introdução aos m é todos de decomposição de domínio",
+      "url": "https://www.math.tamu.edu/~jugal/Coloquio/Coloquio27.html",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 50
+    },
+    {
+      "category": "presentations",
+      "label": "Wiener-Chaos finite element approximations for the Darcy's equation in random porous media",
+      "url": "https://www.math.tamu.edu/~jugal/tamu_SFEM.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 51
+    },
+    {
+      "category": "presentations",
+      "label": "Domain Decomposition Analysis for Heterogeneous Darcy's Flow",
+      "url": "https://www.math.tamu.edu/~jugal/tamu_NA_StokesDarcy.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 52
+    },
+    {
+      "category": "presentations",
+      "label": "Domain Decomposition Analysis for Heterogeneous Darcy's Flow",
+      "url": "https://www.math.tamu.edu/~jugal/sbmac.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 53
+    },
+    {
+      "category": "presentations",
+      "label": "Neumann-Neumann methods for DG discretization of elliptic problems on geometrically non-conforming substructures",
+      "url": "https://www.math.tamu.edu/~jugal/wpdex.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 54
+    },
+    {
+      "category": "presentations",
+      "label": "Domain Decomposition Method for discontinuous Galerkin discretization of elliptic problems with discontinuous coefficients",
+      "url": "https://www.math.tamu.edu/~jugal/finallecture.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 55
+    },
+    {
+      "category": "presentations",
+      "label": "Discretization analysis for the coupling of free fluid flow with porous media flow",
+      "url": "https://www.math.tamu.edu/~jugal/JGalvis2.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 56
+    },
+    {
+      "category": "presentations",
+      "label": "Discretization analysis for the coupling of free fluid flow with porous media flow",
+      "url": "https://www.math.tamu.edu/~jugal/SDslide.pdf",
+      "source": "https://sites.google.com/view/jgalvis/research/presentations",
+      "status": "not-verified",
+      "source_link_id": 57
+    },
+    {
+      "category": "teaching",
+      "label": "A. Numérico",
+      "url": "https://sites.google.com/view/jgalvis/teaching/an",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "retrieved",
+      "source_link_id": 1
+    },
+    {
+      "category": "teaching",
+      "label": "Prog. y Met. Num",
+      "url": "https://sites.google.com/view/jgalvis/teaching/pymn",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "retrieved",
+      "source_link_id": 2
+    },
+    {
+      "category": "teaching",
+      "label": "Numérico II",
+      "url": "https://sites.google.com/view/jgalvis/teaching/mef2019i",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "retrieved",
+      "source_link_id": 3
+    },
+    {
+      "category": "teaching",
+      "label": "Intro Optimización",
+      "url": "https://sites.google.com/view/jgalvis/teaching/optimizacion",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "retrieved",
+      "source_link_id": 4
+    },
+    {
+      "category": "teaching",
+      "label": "V. Compleja",
+      "url": "https://sites.google.com/view/jgalvis/teaching/vc2018ii",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "retrieved",
+      "source_link_id": 5
+    },
+    {
+      "category": "teaching",
+      "label": "E. Diferenciales",
+      "url": "https://sites.google.com/view/jgalvis/teaching/edo2018ii",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "retrieved",
+      "source_link_id": 6
+    },
+    {
+      "category": "teaching",
+      "label": "Prog. Met. Num",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/pymn2018i",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 7
+    },
+    {
+      "category": "teaching",
+      "label": "E. Diferenciales",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/edo2018i",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 8
+    },
+    {
+      "category": "teaching",
+      "label": "A.\nL19: Numerico",
+      "url": "https://sites.google.com/",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "retrieved",
+      "source_link_id": 9
+    },
+    {
+      "category": "teaching",
+      "label": "Métodos Numéricos",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/metnum2017ii",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 10
+    },
+    {
+      "category": "teaching",
+      "label": "A. Numérico II",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/mef2017",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 11
+    },
+    {
+      "category": "teaching",
+      "label": "Ecuac. Diferenc",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/edo2017i",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 12
+    },
+    {
+      "category": "teaching",
+      "label": "Análsis Numérico",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/an2016ii_1",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 13
+    },
+    {
+      "category": "teaching",
+      "label": "Ecuac. Diferenc.",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/edo2016ii",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 14
+    },
+    {
+      "category": "teaching",
+      "label": "Prog. y Met. Numer",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/pymn2016i",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 15
+    },
+    {
+      "category": "teaching",
+      "label": "Ecuac. Diferenc",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/ecuaciones-diferenciales",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 16
+    },
+    {
+      "category": "teaching",
+      "label": "Prog. y Met. Numer",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/pymn2015ii",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 17
+    },
+    {
+      "category": "teaching",
+      "label": "Análisis Numérico",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/an2015ii",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 18
+    },
+    {
+      "category": "teaching",
+      "label": "Prog. y Met. Numér",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/pymn2015i-3",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 19
+    },
+    {
+      "category": "teaching",
+      "label": "Met. Numér. Finanzas",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/mnf2015i",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 20
+    },
+    {
+      "category": "teaching",
+      "label": "A. Numerico II",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/mef2014",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 21
+    },
+    {
+      "category": "teaching",
+      "label": "Prokg. y Met. Numer",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/pymn2014ii",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 22
+    },
+    {
+      "category": "teaching",
+      "label": "A. Funcional",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/af2014i",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 23
+    },
+    {
+      "category": "teaching",
+      "label": "A. Numérico (I)",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/an2014i",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 24
+    },
+    {
+      "category": "teaching",
+      "label": "Mat. Discretas",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/2012-ii-metematicas-discretas",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 25
+    },
+    {
+      "category": "teaching",
+      "label": "TEXAS A&M Mathematics",
+      "url": "https://www.math.tamu.edu/",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "retrieved",
+      "source_link_id": 26
+    },
+    {
+      "category": "teaching",
+      "label": "IMPA",
+      "url": "https://www.impa.br/opencms/pt/",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 27
+    },
+    {
+      "category": "teaching",
+      "label": "27 Coloquio",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/introdd",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 28
+    },
+    {
+      "category": "teaching",
+      "label": "KAUST",
+      "url": "https://www.kaust.edu.sa/",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "retrieved",
+      "source_link_id": 29
+    },
+    {
+      "category": "teaching",
+      "label": "AMCS 347",
+      "url": "https://sites.google.com/a/unal.edu.co/juan-galvis-home/home/teaching/amcs347",
+      "source": "https://sites.google.com/view/jgalvis/teaching/previous",
+      "status": "not-verified",
+      "source_link_id": 30
+    },
+    {
+      "category": "events",
+      "label": "Nuanum2025",
+      "url": "https://sites.google.com/d/1Ns8yTp2arTVaSWwx3m_pjnNs8p1jBB67/p/1W5WRTwLYNJ5961rmVYBOz6fUwxAX8tdH/edit",
+      "source": "https://sites.google.com/view/jgalvis/research/events",
+      "status": "not-verified",
+      "source_link_id": 1
+    },
+    {
+      "category": "events",
+      "label": "MatCovid-19 Latam",
+      "url": "https://scm.org.co/matcovid-19-webinars/",
+      "source": "https://sites.google.com/view/jgalvis/research/events",
+      "status": "not-verified",
+      "source_link_id": 2
+    },
+    {
+      "category": "events",
+      "label": "Workshop on Optimization Methods and Applied Mathematics",
+      "url": "https://sites.google.com/view/womap/home",
+      "source": "https://sites.google.com/view/jgalvis/research/events",
+      "status": "retrieved",
+      "source_link_id": 3
+    },
+    {
+      "category": "seminars",
+      "label": "2018",
+      "url": "https://sites.google.com/view/jgalvis/research/seminario/seminario2018ii",
+      "source": "https://sites.google.com/view/jgalvis/research/seminario",
+      "status": "retrieved",
+      "source_link_id": 1
+    },
+    {
+      "category": "seminars",
+      "label": "2019",
+      "url": "https://sites.google.com/view/jgalvis/research/seminario/seminario-2019",
+      "source": "https://sites.google.com/view/jgalvis/research/seminario",
+      "status": "retrieved",
+      "source_link_id": 2
+    },
+    {
+      "category": "seminars",
+      "label": "2020ii",
+      "url": "https://sites.google.com/view/jgalvis/research/seminario/seminario2020ii",
+      "source": "https://sites.google.com/view/jgalvis/research/seminario",
+      "status": "retrieved",
+      "source_link_id": 3
+    },
+    {
+      "category": "fem",
+      "label": "AQUI",
+      "url": "https://www.youtube.com/playlist?list=PLBgO9Hb_xgFh0IPTYWHNBmm6rY7pZLVDd",
+      "source": "https://sites.google.com/view/jgalvis/videos/fem",
+      "status": "not-verified",
+      "source_link_id": 1
+    },
+    {
+      "category": "research",
+      "label": "Updated list in Workflowy",
+      "url": "https://workflowy.com/shared/a507387a-8778-16d4-f4a3-697aa93a0a72/",
+      "source": "https://sites.google.com/view/jgalvis/research/research-interests",
+      "status": "retrieved",
+      "source_link_id": 1
+    }
+  ]
+}
