@@ -27,11 +27,11 @@ English academic website; Spanish teaching page. Keep the existing repository hi
 - [x] Compile with local Quarto 1.11.10 and validate 10 pages and 339 internal references.
 - [ ] Complete desktop/mobile browser review and check navigation, filters, images and downloads.
 - [ ] Juan reviews the local website and approves publication.
-- [ ] Publish using the manual GitHub Actions workflow and verify the live website.
+- [x] Publish locally rendered HTML through main / root and verify https://jcgalvisa.github.io/.
 - [ ] After successful publication, add the new address to Google Sites while preserving FEM videos.
 
 ## Editorial choices
 
 Use the familiar portrait on Home. Place the recognition photo in News and all three conference photographs in the DD30 gallery. Preserve historic people records as historic; do not infer current student status. New publication metadata comes from publisher pages. Keep uncertain bibliography details visibly traceable and never invent missing facts.
 
-Native Quarto rendering now succeeds. Generated HTML is staged at the repository root with `.nojekyll` for direct main / root publishing. Juan has authorized publication. Local browser access still times out; visual/interactive review should use the published site.
+Native Quarto rendering now succeeds. Generated HTML is staged at the repository root with `.nojekyll` for direct main / root publishing. Juan has authorized publication. Local browser access still times out. The published homepage and publication search/year filters have now been checked in the browser. Full mobile and cross-browser checks remain pending.
