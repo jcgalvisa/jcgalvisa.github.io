@@ -1,0 +1,1458 @@
+[
+  {
+    "id": "wonapde2027",
+    "year": 2027,
+    "date": "January 18–22, 2027",
+    "title": "High-contrast multiscale problems",
+    "details": "WONAPDE 2027, Universidad de Concepción, Concepción, Chile.",
+    "type": "Invited plenary lecture",
+    "topics": [
+      "Multiscale methods",
+      "Domain decomposition"
+    ],
+    "status": "Upcoming",
+    "links": [
+      {
+        "label": "Conference",
+        "url": "https://ci2ma.udec.cl/wonapde2027/speakers/?lang=en"
+      }
+    ]
+  },
+  {
+    "id": "recent-0",
+    "year": 2026,
+    "date": "September 23 2026",
+    "title": "Numerical methods for flow in heterogeneous and random porous media",
+    "details": "Primer Encuentro de Métodos Numéricos, Universidad Militar Nueva Granada, Cajicá, Colombia.",
+    "type": "Invited talk",
+    "topics": [
+      "Porous media flow",
+      "Numerical methods",
+      "Uncertainty quantification"
+    ],
+    "links": []
+  },
+  {
+    "id": "recent-1",
+    "year": 2026,
+    "date": "August 18–21 2026",
+    "title": "Numerical Approximation of Flow Problems in Heterogeneous Multiscale Media",
+    "details": "UN-Encuentro 70, 70th Anniversary of the Department of Mathematics, Universidad Nacional de Colombia, Bogotá, Colombia.",
+    "type": "Invited talk",
+    "topics": [
+      "Multiscale methods",
+      "Porous media flow",
+      "Numerical methods"
+    ],
+    "links": [
+      {
+        "label": "Event website",
+        "url": "https://ciencias.bogota.unal.edu.co/eventos/un-encuentro-70-matematicas/"
+      }
+    ]
+  },
+  {
+    "id": "recent-2",
+    "year": 2026,
+    "date": "June 2–5 2026",
+    "title": "Three-Phase Flow using Semi-Discrete Lagrangian-Eulerian Schemes and Generalized Multiscale Finite Elements",
+    "details": "Fourth Colombian Conference on Applied and Industrial Mathematics (MAPI4), Universidad Icesi, Cali, Colombia.",
+    "type": "Accepted conference contribution",
+    "topics": [
+      "Multiscale methods",
+      "Porous media flow",
+      "Numerical methods"
+    ],
+    "links": [
+      {
+        "label": "Event website",
+        "url": "https://scm.org.co/web/congresos/mapi-4/"
+      }
+    ]
+  },
+  {
+    "id": "recent-3",
+    "year": 2026,
+    "date": "June 2–5 2026",
+    "title": "GIS-Based Methodologies for the Design of Urban Biomass Energy Generators",
+    "details": "Fourth Colombian Conference on Applied and Industrial Mathematics (MAPI4), Universidad Icesi, Cali, Colombia.",
+    "type": "Accepted conference contribution",
+    "topics": [
+      "Applications"
+    ],
+    "links": [
+      {
+        "label": "Event website",
+        "url": "https://scm.org.co/web/congresos/mapi-4/"
+      }
+    ]
+  },
+  {
+    "id": "recent-4",
+    "year": 2026,
+    "date": "April 13 2026",
+    "title": "Introduction to Scientific Computing",
+    "details": "Seminar on Research Foundations and Contemporary Physics, Department of Physics, Universidad Nacional de Colombia, Bogotá, Colombia. Topics: mathematical modeling, scientific computing, numerical simulation, finite element methods, and porous media flow.",
+    "type": "Invited lecture",
+    "topics": [
+      "Porous media flow",
+      "Numerical methods",
+      "Scientific computing"
+    ],
+    "links": []
+  },
+  {
+    "id": "recent-5",
+    "year": 2026,
+    "date": "January 19–23 2026",
+    "title": "Coarse approximation and preconditioning of high-contrast multiscale problems",
+    "details": "LACIAM II, Universidad Técnica Federico Santa María, Valparaíso, Chile.",
+    "type": "Plenary lecture",
+    "topics": [
+      "Multiscale methods"
+    ],
+    "links": []
+  },
+  {
+    "id": "recent-6",
+    "year": 2025,
+    "date": "September 1 2025",
+    "title": "Introduction to Scientific Computing",
+    "details": "Machine Learning for Scientists (ML4Sci), Department of Physics, Universidad Nacional de Colombia, Bogotá, Colombia.",
+    "type": "Invited lecture",
+    "topics": [
+      "Scientific computing"
+    ],
+    "links": []
+  },
+  {
+    "id": "recent-7",
+    "year": 2025,
+    "date": "June 2025",
+    "title": "Introduction to Scientific Computing",
+    "details": "Escuela Tecnológica Instituto Técnico Central (ETITC), Bogotá, Colombia.",
+    "type": "Invited lecture",
+    "topics": [
+      "Scientific computing"
+    ],
+    "links": []
+  },
+  {
+    "id": "recent-8",
+    "year": 2024,
+    "date": "June 12–14, 2024",
+    "title": "Robust Domain Decomposition Strategies for High-Contrast Multiscale Problems on Irregular Domains",
+    "details": "III Colombian Conference on Applied and Industrial Mathematics (MAPI3), Universidad Industrial de Santander, Bucaramanga, Colombia. Joint work with Juan G. Calvo.",
+    "type": "Invited academic session",
+    "topics": [
+      "Multiscale methods",
+      "Domain decomposition"
+    ],
+    "links": []
+  },
+  {
+    "id": "recent-9",
+    "year": 2023,
+    "date": "June 5–9 2023",
+    "title": "Multiscale methods and domain decomposition for high-contrast problems",
+    "details": "XXII Colombian Congress of Mathematics, Tunja, Colombia.",
+    "type": "Plenary / closing lecture",
+    "topics": [
+      "Multiscale methods",
+      "Domain decomposition"
+    ],
+    "links": []
+  },
+  {
+    "id": "recent-10",
+    "year": 2023,
+    "date": "January 17 2023",
+    "title": "An exponential integration generalized multiscale finite element method for parabolic problems",
+    "details": "Numerical Analysis Seminar, The University of Hong Kong.",
+    "type": "Seminar presentation",
+    "topics": [
+      "Multiscale methods",
+      "Numerical methods"
+    ],
+    "links": []
+  },
+  {
+    "id": "recent-11",
+    "year": 2022,
+    "date": "November 28–December 2 2022",
+    "title": "A porous media fracture model",
+    "details": "XV GAFEVOL Congress, Universidad Nacional de Colombia, Manizales.",
+    "type": "Conference presentation",
+    "topics": [
+      "Porous media flow"
+    ],
+    "links": []
+  },
+  {
+    "id": "recent-12",
+    "year": 2022,
+    "date": "February 21–25 2022",
+    "title": "Multiscale preconditioners for linear elastic topology optimization",
+    "details": "XXIII SIMMAC, Universidad de Costa Rica (online).",
+    "type": "Conference presentation",
+    "topics": [
+      "Multiscale methods",
+      "Applications"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-5",
+    "year": 2021,
+    "date": "2021",
+    "title": "A phase field porous media fracture model based on homogenization theory, Workshop on Simulation and Inversion Methods in Geophysics \"HPC, deep learning and numerics in geophysics \" , Nov. 18th-19th, 2021",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods",
+      "Porous media flow"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-6",
+    "year": 2021,
+    "date": "2021",
+    "title": "On high-order conservative finite element methods for heterogeneous problems, MCA2021, July 12-23, 2021, Universidad de Buenos Aires, Argentina, (Virtual).",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Numerical methods"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-7",
+    "year": 2021,
+    "date": "2021",
+    "title": "Multiscale preconditioners for linear elastic topology optimization, MCA2021, July 12-23, 2021, Universidad de Buenos Aires, Argentina, (Virtual).",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods",
+      "Applications"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-8",
+    "year": 2020,
+    "date": "2020",
+    "title": "CR, P1 and Iterative Methods for Heterogeneous Problems. 26th International Domain Decomposition Conference, DD XXVI, in Hong Kong, China. December 7-12, 2020. https://www.math.cuhk.edu.hk/conference/dd26/?Conference-Home",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Domain decomposition"
+    ],
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://www.math.cuhk.edu.hk/conference/dd26/?Conference-Home="
+      }
+    ]
+  },
+  {
+    "id": "archive-9",
+    "year": 2020,
+    "date": "2020",
+    "title": "ROBUST SOLVERS AND APPROXIMATION FOR HIGH-CONTRAST MULTISCALE PROBLEMS. Coloquio de Matemáticas Universidad de los Andes. Colombia, Diciembre 3 de 2020.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-10",
+    "year": 2020,
+    "date": "2020",
+    "title": "Crouzeix-Raviart, Lagrange finite elements and iterative methods for elliptic heterogeneous problems. MATHROCKS Worskhop on Simulation and Inversion Methods in Geophysics. Nov 5th and 6th, 2020. https://www.mathrocks.science/activities.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Numerical methods"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-11",
+    "year": 2020,
+    "date": "2020",
+    "title": "Conferencia Inaugural: U na introducción a la aproximación numérica de ecuaciones diferenciales parciales usando el método de elementos finitos. II Encuentro Matemático del Caribe. Cartagena, 9-12 de Septiembre de 2020.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Numerical methods"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-12",
+    "year": 2020,
+    "date": "2020",
+    "title": "Participación en el WEBINAR COVID-19: RETOS, AVANCES Y PROPUESTAS DESDE LA FACULTAD DE CIENCIAS con la charla “Modelamiento matemático del Covid, actividades del grupo de Matemática Aplicada”. Mayo 7 de 2020. Disponible en http://ciencias.bogota.unal.edu.co/contingencia-covid-19/webinars/ .",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Applications"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-13",
+    "year": 2020,
+    "date": "2020",
+    "title": "Introducción a la epidemiología matemática. Webinar realizado el día 6 de marzo de 2020 por la Comisión de Matemáticas Aplicadas e Industriales (CMAI) de la Sociedad Colombiana de Matemáticas (SCM) acerca de matemáticas, computación y COVID-1. Colombia.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Scientific computing",
+      "Applications"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-14",
+    "year": 2019,
+    "date": "2019",
+    "title": "Conferencia Inaugural: Introducción a los Métodos de Descomposición de Domínios, Primer Encuentro Suroccidental de Matemáticas y Matemáticas Aplicadas, Universidad del Valle/Universidad Javeriana, Cali, Colombia, Noviembre 20-24, 2019.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Domain decomposition"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-15",
+    "year": 2019,
+    "date": "2019",
+    "title": "ROBUST SOLVERS FOR HIGH-CONTRAST MULTISCALE PROBLEMS, - DYNAMICS, EQUATIONS AND APPLICATIONS - dea.agh.edu.pl, 16 to 20 September 2019, Faculty of Applied Mathematics at the AGH University of Science and Technology, Krakow, Poland.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-16",
+    "year": 2019,
+    "date": "2019",
+    "title": "Fast multiscale contrast independent preconditioner for linear elastic topology optimization problems, Congress on Mathematical and Computational Modeling of the Earth, 24-25 Mayo de 2019, Barcelona, Spain.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods",
+      "Applications"
+    ],
+    "links": []
+  },
+  {
+    "id": "recent-13",
+    "year": 2018,
+    "date": "August 10–11 2018",
+    "title": "Introduction to the numerical computation of partial differential equations",
+    "details": "First Colombian Conference on Applied and Industrial Mathematics (MAPI I), Bogotá, Colombia.",
+    "type": "Plenary lecture",
+    "topics": [
+      "Numerical methods"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-17",
+    "year": 2018,
+    "date": "2018",
+    "title": "Conferencia plenaria: Introducción a los métodos de descomposición de dominios, X Simposio Nororiental de Matemáticas, 5 -7 de Diciembre de 2018 en la Universidad Industrial de Santander (UIS), en Bucaramanga, departamento de Santander, Colombia.",
+    "details": "",
+    "type": "Plenary lecture",
+    "topics": [
+      "Domain decomposition"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1SiyWFAalifU65wpI8BKC8aabMYOWibkl/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "archive-18",
+    "year": 2018,
+    "date": "2018",
+    "title": "Elementos finitos conservativos de alto orden, X Simposio Nororiental de Matemáticas, 5 -7 de Diciembre de 2018 en la Universidad Industrial de Santander (UIS), en Bucaramanga, departamento de Santander, Colombia.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Applied mathematics"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1Us5v23mIkInYd4-xZXXIzrZmCItKIZ7E/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "archive-19",
+    "year": 2018,
+    "date": "2018",
+    "title": "Introducción a los métodos de descomposición de dominios, 4 Coloquio de Matemáticas Aplicadas y 1 Encuentro Internacional de Matemáticas Aplicadas, Universidad Militar Nueva Granada, Cajicá, noviembre 6 de 2018.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Domain decomposition"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1KGC042d88ErDHVVuNAWEQBtE8hTUmXo8/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "archive-21",
+    "year": 2018,
+    "date": "2018",
+    "title": "On higher order conservative methods, 5th International Congress on Multiphysics, Multiscale, and Optimization Problems, May 24-26, 2018, Bilbao, Spain",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods",
+      "Numerical methods"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-22",
+    "year": 2018,
+    "date": "2018",
+    "title": "Minicurso: Multiscales and domain decomposition method. Programa de verao, Universidade Federal de Belo Horizonte, Fevereiro de 2018.",
+    "details": "",
+    "type": "Minicourse",
+    "topics": [
+      "Multiscale methods",
+      "Domain decomposition"
+    ],
+    "links": []
+  },
+  {
+    "id": "recent-14",
+    "year": 2017,
+    "date": "June 5–9 2017",
+    "title": "XXI Colombian Congress of Mathematics, Bogotá, Colombia.",
+    "details": "",
+    "type": "Plenary lecture",
+    "topics": [
+      "Applied mathematics"
+    ],
+    "links": []
+  },
+  {
+    "id": "recent-15",
+    "year": 2017,
+    "date": "February 6–10 2017",
+    "title": "Overlapping methods for high-contrast multiscale problems",
+    "details": "24th International Conference on Domain Decomposition Methods, Longyearbyen, Svalbard, Norway.",
+    "type": "Plenary lecture",
+    "topics": [
+      "Multiscale methods",
+      "Domain decomposition"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-23",
+    "year": 2017,
+    "date": "2017",
+    "title": "Overlapping methods for high-contrast multiscale problems, Invited oppening talk, XI EMED, 20 a 22 de Novembro de 2017, Po.cos de Caldas-MG, UNIFAL-MG.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.dropbox.com/s/dmrq6gbtmgip7ru/EMED2017.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "id": "archive-24",
+    "year": 2017,
+    "date": "2017",
+    "title": "A mass conservative generalized MsFEM for two-phase flow in heterogeneous porous media, International Conference on Groundwater - IGWC 2017, August 28-31, Bogotá, Colombia.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods",
+      "Porous media flow",
+      "Numerical methods"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.dropbox.com/s/guxdjeqn4m9l88h/IGWC2017.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "id": "archive-25",
+    "year": 2017,
+    "date": "2017",
+    "title": "High-contrast problems, High-order approximation and local conservation, MCA2017, July 24-28, 2017, at Centre Mont-Royal and McGill University, Montreal, Canadá.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Applied mathematics"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.dropbox.com/s/3obxkc2i7lm74yl/mcafv2.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "id": "archive-26",
+    "year": 2017,
+    "date": "2017",
+    "title": "Inaugural talk at EMALCA (Escuela de Matemática de América Latina y el Caribe). Medellin, Junio 2017.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Applied mathematics"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.dropbox.com/s/zxvujh8kwzp5vye/Emalca2017pl3.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "id": "archive-28",
+    "year": 2017,
+    "date": "2017",
+    "title": "Rubust method for heterogeneous dam problem. 24 Domain Decomposition Internacional Conference, Longyearbyen, Svalbard, Feb 6-10, 2017.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Domain decomposition"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-29",
+    "year": 2017,
+    "date": "2017",
+    "title": "On high-order finite volume methods, 24 Domain Decomposition Internacional Conference, Longyearbyen, Svalbard, Feb 6-10, 2017.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Domain decomposition",
+      "Numerical methods"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.dropbox.com/s/pioqjsg2mlt9t0z/dd24fv.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "id": "archive-31",
+    "year": 2016,
+    "date": "2016",
+    "title": "Multiscale discretizations and iterative methods for high-contrast elliptic problems. II Congresso Brasileiro de Jovens Pesquisadores em Matemtica Pura e Aplicada, IMECC/Unicamp, Campinas/SP, Brazil, 5 a 7 de dezembro 2016.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.dropbox.com/s/5k4lsv44smh6pop/campinas2016.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "id": "archive-32",
+    "year": 2016,
+    "date": "2016",
+    "title": "Calculo numérico de ecuaciones diferenciales parciales. Universidad Nacional de Colombia, Sede Manizales. Nov 25 de 2016.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Numerical methods",
+      "Scientific computing"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-33",
+    "year": 2016,
+    "date": "2016",
+    "title": "Temas de mátematica aplicada en la Universidad Nacional de Colombia. VI Escuela de Matemáticas del Caribe. Cartagena Nov 16-18, 2016. Conferencia Inaugural.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Applied mathematics"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-34",
+    "year": 2016,
+    "date": "2016",
+    "title": "On high-order finite volume method. 10th International Conference on Scientific Computing and Applications (ICSCA 2016). Toronto, June 6 - 10, 2016, The Fields Institute.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Numerical methods",
+      "Scientific computing"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.dropbox.com/s/b9g25xwrx399hai/ICSCA2016_v2.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "id": "archive-35",
+    "year": 2015,
+    "date": "2015",
+    "title": "A mass conservative generalized multiscale finite element method With application to two-phase flow in heterogeneous porous media, orkshop on Simulation of Complex Processes in Porous Media, Rio de Janeiro, September 25-26, 2015.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods",
+      "Porous media flow",
+      "Numerical methods"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-36",
+    "year": 2015,
+    "date": "2015",
+    "title": "Asymptotic expansions for high contrast problems, XX Colombian Congress of Mathematics, Manizales, Colombia, July 21 to 24 2015.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Applied mathematics"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.dropbox.com/s/qir9oy6pnmefmf6/CCMAE.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "id": "archive-37",
+    "year": 2015,
+    "date": "2015",
+    "title": "Recent results in the approximation of High-contrast problems, Semiplenary talk, XX Colombian Congress of Mathematics, Manizales, Colombia, July 21 to 24 2015.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Applied mathematics"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.dropbox.com/s/9n4k2294z7lsnts/CCMHC.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "id": "archive-38",
+    "year": 2015,
+    "date": "2015",
+    "title": "Aproximación Numerica de Problemas Multiescala, Seminario Universidad de Cartagena, Cartagena, Colombia, Junio 24, 2015.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://dl.dropbox.com/s/qjjncqh26w71zi1/blank.pdf.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "id": "archive-39",
+    "year": 2014,
+    "date": "2014",
+    "title": "On elliptic equations with log-normal coefficients ,6 Encuentro Regional de Matemáticas, instituto de Matemáticas, Univerisidad de Antioquia, Medellín, Antioquia, 10 y 11 de Diciembre de 2014,",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Applied mathematics"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://dl.dropbox.com/s/uvwasbqqxqgobus/UdA.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "id": "archive-40",
+    "year": 2014,
+    "date": "2014",
+    "title": "Recent developments in the approximation of high-contrast flow problems, 1st IMPA-INTERPORE Workshop on Porous Media, Rio de Janeiro, Brazil, October 19-21, 2014.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Porous media flow"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-41",
+    "year": 2013,
+    "date": "2013",
+    "title": "Regularity results for the ordinary product stochastic pressure equation, International Conference on Applied Mathematics and Informatics ICAMI2013. San Andres Island - November 24-29, 2013.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Uncertainty quantification"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://dl.dropbox.com/s/9d2kvpoqkvbo887/Icami2013.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-42",
+    "year": 2013,
+    "date": "2013",
+    "title": "Generalized multiscale finite element methods (GMsFEM), International Conference on Applied Mathematics and Informatics ICAMI2013. San Andres Island - November 24-29, 2013.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods",
+      "Numerical methods"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://dl.dropbox.com/s/bqy6of6hp86b27a/Icami2013.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-43",
+    "year": 2013,
+    "date": "2013",
+    "title": "Métodos tipo \"divide y vencerás'' para la aproximación numérica de soluciones de EDPs. Coloquio de Matemática, Departamento de Matemáticas, Universidad Nacional de Colombia, Bogotá. 2013",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Numerical methods"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://dl.dropbox.com/s/l8fc061yucs89ev/ColoquioUnal2012.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-44",
+    "year": 2012,
+    "date": "2012",
+    "title": "Domain decomposition preconditioners for high-contrast multiscale problems, 21st International Conference on Domain Decomposition Methods, at Inria Rennes-Bretagne-Atlantique, France, on June 25-29, 2012.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods",
+      "Domain decomposition"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://dl.dropbox.com/s/mv6vaefj7osdmjn/DD21_2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-45",
+    "year": 2012,
+    "date": "2012",
+    "title": "Spectral multiresolution AMG, 21st International Conference on Domain Decomposition Methods, at Inria Rennes-Bretagne-Atlantique, France, on June 25-29, 2012.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Domain decomposition"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://dl.dropbox.com/s/t7dnc5qqtqwogpx/MGHCCDD21.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-46",
+    "year": 2012,
+    "date": "2012",
+    "title": "Domain decomposition and multiscale methods for high contrast elliptic equations, 21st International Conference on Domain Decomposition Methods, at Inria Rennes-Bretagne-Atlantique, France, on June 25-29, 2012.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods",
+      "Domain decomposition"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://dl.dropbox.com/s/4owy7nqdwsmjssx/DD21_3v3.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-47",
+    "year": 2012,
+    "date": "2012",
+    "title": "Regularity for stochastic coeffient elliptic problems. 35th Annual Texas Partial Differential Equations Conference March 3-4, 2012",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Uncertainty quantification"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.dropbox.com/s/m6ta485mp5gbf2p/ChaosFEMtxpde.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-48",
+    "year": 2012,
+    "date": "2012",
+    "title": "A systematic coarse-scale model reduction technique for parameter-dependent flows in highly heterogeneous media. The finite element rodeo 2012, March 2-3, 2012, Rice University, Houston, Texas.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Porous media flow",
+      "Numerical methods"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.dropbox.com/s/eeglr5bf8g7r6x7/Rodeo2012.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-49",
+    "year": 2012,
+    "date": "2012",
+    "title": "Multiscale methods for high-contrast problems using local spectral basis functions. Joint Mathematics Meetings, Boston, MA January 4-7, 2012 (AMS Special Session on Local Field Properties, Microstructure, and Multiscale Modeling of Heterogeneous Media). ",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.dropbox.com/s/be7u5pid43ka5r6/JMM_Boston2011.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-50",
+    "year": 2011,
+    "date": "2011",
+    "title": "Minicourse: Introdução a Aproximação Num é rica de Equa çõ es Diferenciais Parciais Via o M é todo de Elementos Finitos. 28 Col ó quio Brasileiro de Matemática, IMPA, Rio de Janeiro, 18 a 29 de julho de 2011.",
+    "details": "",
+    "type": "Minicourse",
+    "topics": [
+      "Applied mathematics"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-51",
+    "year": 2011,
+    "date": "2011",
+    "title": "Robust Multiscale Solvers for Stokes/Darcy Coupling. SIAM Conference on Mathematical & Computational Issues in the Geosciences, Long Beach, California, March 21-24, 2011.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods",
+      "Porous media flow"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.dropbox.com/s/6ouftp9wl3f5wc2/SIAMGS11.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-52",
+    "year": 2011,
+    "date": "2011",
+    "title": "Multilevel Model Reduction Approaches for Flows in Multiscale Porous Media. SIAM Conference on Mathematical & Computational Issues in the Geosciences, Long Beach, California, March 21-24, 2011",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods",
+      "Porous media flow"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.dropbox.com/s/4rrodgeno5ipfws/MGHCC.pdf?m="
+      }
+    ]
+  },
+  {
+    "id": "archive-53",
+    "year": 2011,
+    "date": "2011",
+    "title": "Regularity for stochastic coefficient elliptic problems, The finite element rodeo 2011, Texas A&M on February 25-26.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Numerical methods",
+      "Uncertainty quantification"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.dropbox.com/s/67jz7p8qt3vl5cs/ChaosFEM.pdf?m="
+      }
+    ]
+  },
+  {
+    "id": "archive-54",
+    "year": 2011,
+    "date": "2011",
+    "title": "POSTER PRESENTATION: Multiscale model reduction for flows in hihg-contrast media, IAMCS Workshop in Large-Scale Inverse Problems and Uncertainty Quantification, Texas A&M, February 24-25, 2011.",
+    "details": "",
+    "type": "Poster",
+    "topics": [
+      "Multiscale methods",
+      "Porous media flow",
+      "Uncertainty quantification"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.dropbox.com/s/t87vwbkcta1e4fo/poster_uq.pdf?m="
+      },
+      {
+        "label": "Event",
+        "url": "https://isc.tamu.edu/events/inverseuq/inverseuq.html/view"
+      }
+    ]
+  },
+  {
+    "id": "archive-55",
+    "year": 2011,
+    "date": "2011",
+    "title": "Spectrally Constructed Coarse Spaces, 20th International Conference on Domain Decomposition Methods at UC San Diego, in La Jolla, California, February 7-11, 2011.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Domain decomposition"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.dropbox.com/s/8mzjabuaqptp2mx/DD20HCC.pdf?m="
+      },
+      {
+        "label": "Event",
+        "url": "https://ccom.ucsd.edu/~dd20/"
+      }
+    ]
+  },
+  {
+    "id": "archive-56",
+    "year": 2010,
+    "date": "2010",
+    "title": "Domain Decomposition for High-Contrast Problems. Texas A&M Numerical Analysis Seminar, October 27, 2010. ",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Domain decomposition",
+      "Numerical methods"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.dropbox.com/s/s5xg2ftz90du77w/nahcc.pdf?m="
+      }
+    ]
+  },
+  {
+    "id": "archive-57",
+    "year": 2010,
+    "date": "2010",
+    "title": "A weighted Poincare inequality and applications to Domain Decomposition. Texas A&M Postdoc Colloquiums, October 14, 2010.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Domain decomposition"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/Lunch10.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-58",
+    "year": 2010,
+    "date": "2010",
+    "title": "FETI Methods for Mortar Coupling of Stokes-Darcy Systems. SIAM Annual Meeting, Pittsburgh, July 12-16, 2010.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Domain decomposition",
+      "Porous media flow"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/galvisSIAMAN10.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-59",
+    "year": 2010,
+    "date": "2010",
+    "title": "Multiscale Simulation Techniques for High-Contrast Subsurface Flows, Pervasively Parallel Solutions for Partial Differential Equations (PPS4PDEs), KAUST, Saudi Arabia, May 2-5, 2010.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods",
+      "Porous media flow"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/2c-galvis.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-60",
+    "year": 2010,
+    "date": "2010",
+    "title": "Wiener-Chaos finite element methods for the approximation of infinite-dimensional stochastic elliptic equations. Computational Mathematics Seminar Series, Center of Computation and Technology, LSU, Baton Rouge, LA, April 12, 2010.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Numerical methods",
+      "Uncertainty quantification"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/ChaosFEMlsu.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-61",
+    "year": 2010,
+    "date": "2010",
+    "title": "Numerical homogenization for high-contrast elliptic problems using local spectral basis functions. 33rd Annual Texas Partial Differential Equations Conference TXPDE, April 10-11, 2010 University of Texas at Austin.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods",
+      "Numerical methods"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/txpde10.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-62",
+    "year": 2010,
+    "date": "2010",
+    "title": "POSTER PRESENTATION: Domain decomposition preconditioners for multiscale flows inhigh contrast media. InterPore 2010 Conference and Annual Meeting. March 14-17, Texas A&M University, College Station, TX, 2010.",
+    "details": "",
+    "type": "Poster",
+    "topics": [
+      "Multiscale methods",
+      "Domain decomposition",
+      "Porous media flow"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/poster_iterpore.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-63",
+    "year": 2010,
+    "date": "2010",
+    "title": "Domain decomposition preconditioners for multiscale flows in high contrast media. Spring 2010 Finite Element Rodeo, Southern Methodist University, Dallas, TX, March 5-6, 2010.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods",
+      "Domain decomposition",
+      "Porous media flow",
+      "Numerical methods"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/rodeo10.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-64",
+    "year": 2010,
+    "date": "2010",
+    "title": "Coarse spaces for high-contrast multiscale problems. Workshop on Multiscale/multiphysics discretizations, solvers, and coupling for engineering applications. KAUST, Saudi Arabia, January 30, 2010.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods",
+      "Domain decomposition"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/kaust_10.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-65",
+    "year": 2009,
+    "date": "2009",
+    "title": "FETI and FETI-DP for Darcy-Mortar-Stokes systems. SIAM Conference on Analysis of Partial Differential Equations. Miami, Florida, December 7-10, 2009.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Domain decomposition",
+      "Porous media flow"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/SIAMPDE2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-66",
+    "year": 2009,
+    "date": "2009",
+    "title": "Chaos finite elements. Texas A&M Postdoc Colloquiums. October, 2009.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Numerical methods",
+      "Uncertainty quantification"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/lunch2009.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-67",
+    "year": 2009,
+    "date": "2009",
+    "title": "FETI for Darcy-Mortar-Stokes systems. 19th International Conference on Domain Decomposition Methods, Zhangjiajie, China, August 17-22, 2009.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Domain decomposition",
+      "Porous media flow"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/DD19_FETIStokesDarcySHORT.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-68",
+    "year": 2009,
+    "date": "2009",
+    "title": "Multiscale finite element methods for high-contrast problems. 19th International Conference on Domain Decomposition Methods, Zhangjiajie, China, August 17-22, 2009.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods",
+      "Domain decomposition",
+      "Numerical methods"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/galvis_zhangjiajie09.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-69",
+    "year": 2009,
+    "date": "2009",
+    "title": "Minicourse: Introdução aos m é todos de decomposição de domínio. 27 Col ó quio Brasileiro de Matemática IMPA, Rio de Janeiro, 27 a 31 de julho de 2009.",
+    "details": "",
+    "type": "Minicourse",
+    "topics": [
+      "Applied mathematics"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/Coloquio/Coloquio27.html"
+      }
+    ]
+  },
+  {
+    "id": "archive-70",
+    "year": 2009,
+    "date": "2009",
+    "title": "Wiener-Chaos finite element approximations for the Darcy's equation in random porous media. Finite Element Rodeo, Institute for Computational Engineering and Sciences The University of Texas at Austin. Feb. 27 & 28, 2009.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Porous media flow",
+      "Numerical methods",
+      "Uncertainty quantification"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/tamu_SFEM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-71",
+    "year": 2008,
+    "date": "2008",
+    "title": "Domain Decomposition Analysis for Heterogeneous Darcy's Flow. Numerical Analysis Seminar at Department of MathematicsTexas A&M University, September 2008.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Domain decomposition",
+      "Porous media flow",
+      "Numerical methods"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/tamu_NA_StokesDarcy.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-72",
+    "year": 2008,
+    "date": "2008",
+    "title": "Domain Decomposition Analysis for Heterogeneous Darcy's Flow. Pr é mio Odelar Linhares Apresenta çõ es das Teses Indicadas SBMAC 2008. July 07-08, 2008.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Domain decomposition",
+      "Porous media flow"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/sbmac.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-73",
+    "year": 2008,
+    "date": "2008",
+    "title": "Preconditioners for DG discretization of elliptic problems on geometrically non-conforming substructuresat. Computational and Mathematical Challenges in Waves, Wells & Weather, Computational and Mathematical Challenges in Waves, Wells & Weather, IMPARio de Janeiro, March 24-28, 2008.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Applied mathematics"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-74",
+    "year": 2007,
+    "date": "2007",
+    "title": "Neumann-Neumann methods for DG discretization of elliptic problems on geometrically non-conforming substructures. X Workshop em Equa çõ es Diferenciais Parciais-Impa, August 2007, Rio de Janeiro, Brazil.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Domain decomposition"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/wpdex.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-75",
+    "year": 2007,
+    "date": "2007",
+    "title": "Domain Decomposition Method for discontinuous Galerkin discretization of elliptic problems with discontinuous coefficients. ESCUELA CIMPA-UNESCO-REALMA-COLOMBIA Matemáticas para modelamiento y simulaci ó n , June 2007, Cali, Colombia.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Domain decomposition"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/finallecture.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-76",
+    "year": 2007,
+    "date": "2007",
+    "title": "Discretization analysis for the coupling of free fluid flow with porous media flow. ESCUELA CIMPA-UNESCO-REALMA-COLOMBIA Matemáticas para modelamiento y simulaci ó n , June 2007, Cali, Colombia.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Porous media flow"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/JGalvis2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-77",
+    "year": 2006,
+    "date": "2006",
+    "title": "Discretization analysis for the coupling of free fluid flow with porous media flow. PDE Seminar at Worcester Polytechnic Institute (WPI), November 2006.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Porous media flow"
+    ],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://www.math.tamu.edu/~jugal/SDslide.pdf"
+      }
+    ]
+  },
+  {
+    "id": "archive-78",
+    "year": 2006,
+    "date": "2006",
+    "title": "Discretization of Stokes/Darcy Coupling. Workshop: Discontinuous Galerkin and Multiscale Finite Element Methods for Partial Differential Equations - Theory and Applications. Universidade Federal de Santa Catarina, February 2006, Santa Catarina, Brazil.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Multiscale methods",
+      "Porous media flow",
+      "Numerical methods"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-79",
+    "year": 2005,
+    "date": "2005",
+    "title": "Mortar Discretization For Coupling Stokes Darcy, discrete - conditions and error analysis. IX Workshop em Equa çõ es Diferenciais Parciais-Impa, July 2005, Rio de Janeiro, Brazil.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Porous media flow"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-80",
+    "year": 2004,
+    "date": "2004",
+    "title": "Inf-sup for coupling Stokes-Darcy. XXV Latin American Congress on Computational Methods in Engineering, CILAMCE XXV, November, 2004, Recife, Brazil.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Porous media flow"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-81",
+    "year": 2004,
+    "date": "2004",
+    "title": "Finite Elements for well-reservoir coupling. Rio Oil and Gas Expo and Conference 2004. Octorber 4-7, 2004. Rio de Janeiro, Brazil.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Porous media flow",
+      "Numerical methods"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-82",
+    "year": 2004,
+    "date": "2004",
+    "title": "Finite Elements for well-reservoir Coupling. The SPE 2004 South American & Caribbean Student Presentation and Paper Contest, June 17 - 18, 2004 at Vitoria - ES (Brazil).",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Porous media flow",
+      "Numerical methods"
+    ],
+    "links": []
+  },
+  {
+    "id": "archive-83",
+    "year": 2004,
+    "date": "2004",
+    "title": "Inf-sup condition for the coupling of Stokes and Darcy equations. 1st LNCC Meeting on Computational Modeling, August, 2004, Petr ó polis, Brazil.",
+    "details": "",
+    "type": "Presentation",
+    "topics": [
+      "Porous media flow"
+    ],
+    "links": []
+  }
+]
