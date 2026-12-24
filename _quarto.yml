@@ -5,7 +5,9 @@ project:
     - "*.qmd"
   pre-render:
     - python scripts/generate.py
+    - python scripts/build_dd30_proceedings.py
   resources:
+    - dd30-proceedings/
     - assets/
     - data/
     - robots.txt

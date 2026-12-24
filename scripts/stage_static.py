@@ -15,7 +15,7 @@ for entry in OUT.iterdir():
         # Already present as tracked source resources at the same public path.
         continue
     if entry.is_dir():
-        if entry.name!='site_libs':
+        if entry.name not in {'site_libs','dd30-proceedings'}:
             raise SystemExit(f'Unexpected output folder: {entry.name}; review before staging.')
         shutil.copytree(entry,ROOT/entry.name,dirs_exist_ok=True)
     elif entry.suffix in {'.html','.json','.xml','.txt'} or entry.name=='.nojekyll':
