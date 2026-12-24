@@ -6,6 +6,7 @@ project:
   pre-render:
     - python scripts/generate.py
     - python scripts/build_dd30_proceedings.py
+    - python scripts/generate_presentations.py
   resources:
     - dd30-proceedings/
     - assets/
