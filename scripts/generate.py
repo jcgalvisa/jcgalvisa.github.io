@@ -43,7 +43,7 @@ description: Publications by Juan Galvis in multiscale methods, domain decomposi
 <div class="filters"><label>Search title or author<input id="pub-search" type="search" placeholder="e.g. Galvis, multiscale, Darcy"></label><label>Year<select id="pub-year"><option value="">All years</option></select></label><label>Topic<select id="pub-topic"><option value="">All topics</option></select></label><label>Type<select id="pub-type"><option value="">All types</option></select></label></div>
 <p id="pub-count" role="status" aria-live="polite"></p>
 <div id="publications">'''+''.join(rows)+'''</div><p id="pub-empty" class="empty" hidden>No publications match these filters.</p>
-<p class="muted">Bibliographic records migrated from the previous academic website; source links are retained. Entries without independently verified publisher metadata retain their original citation. See the <a href="legacy.html">links archive</a> for the historical list.</p>
+
 ```
 '''
     (ROOT/'publications.qmd').write_text(page,encoding='utf-8')
