@@ -23,15 +23,13 @@
     },
     {
       "name": "José Sebastián Naranjo Spadafora",
-      "topic": "Surrogate networks and their applications."
+      "topic": "Surrogate networks and their applications.",
+      "detail": "Co-adviser: andres.gonzalez."
     },
     {
       "name": "Alejandro Enrique Aguilar Sánchez",
-      "topic": "Bayesian data assimilation and ensemble Kalman filtering."
-    },
-    {
-      "name": "Luis Fernando Contreras Hernández",
-      "topic": "Generalized Multiscale Finite Element Methods and exponential integrators."
+      "topic": "Bayesian data assimilation and ensemble Kalman filtering.",
+      "detail": "Co-adviser: Prof. Arles Rodríguez."
     }
   ],
   "undergraduate_students": [
