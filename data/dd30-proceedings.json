@@ -40,21 +40,10 @@
     "website": "https://ingenieria.bogota.unal.edu.co/DD30/"
   },
   "banner": {
-    "src": "../assets/images/dd30-colleagues.jpg",
-    "alt": "Three conference participants together on the DD30 stage in Bogotá."
+    "src": "../assets/images/dd30-campus.png",
+    "alt": "DD30 conference artwork over a photograph of the university campus at sunset."
   },
-  "gallery": [
-    {
-      "src": "../assets/images/dd30-presentation.jpg",
-      "alt": "Participants at a DD30 presentation.",
-      "caption": "Scientific exchange at DD30."
-    },
-    {
-      "src": "../assets/images/dd30-moment.jpg",
-      "alt": "A greeting on the conference stage at DD30.",
-      "caption": "Conference moments in Bogotá."
-    }
-  ],
+  "gallery": [],
   "future_sections": [
     {
       "title": "Call for Contributions",
