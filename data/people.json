@@ -2,15 +2,18 @@
   "phd_students": [
     {
       "name": "Juan David Hernández Ramírez",
-      "topic": "Multiscale methods and numerical linear algebra."
+      "topic": "Multiscale methods and numerical linear algebra.",
+      "detail": "Co-adviser: Prof. Jorge Mauricio Ruiz."
     },
     {
       "name": "Jonhatan Castillo Barajas",
-      "topic": "Hyperbolic conservation laws and a posteriori CFL stability bounds."
+      "topic": "Hyperbolic conservation laws and a posteriori CFL stability bounds.",
+      "detail": "Co-advisers: Prof. Eduardo Abreu and Prof. Leonardo Rendón."
     },
     {
       "name": "Cristian Felipe Morales Suárez",
-      "degree": "Mechanical Engineering PhD."
+      "degree": "Mechanical Engineering PhD.",
+      "detail": "Co-adviser: Prof. Carlos Humberto Galeano."
     }
   ],
   "masters_students": [
