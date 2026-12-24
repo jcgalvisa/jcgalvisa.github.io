@@ -1,0 +1,102 @@
+{
+  "title": "DD30 Proceedings",
+  "subtitle": "Domain Decomposition Methods in Science and Engineering XXX",
+  "status": "Coming Soon — Call for Contributions",
+  "conference": "Bogotá, Colombia · December 7–11, 2026",
+  "intro": [
+    "Following the successful completion of the 30th International Conference on Domain Decomposition Methods (DD30) in Bogotá, Colombia, preparations are underway for the publication of the conference proceedings.",
+    "This page will serve as a central information hub for authors and contributors. Submission guidelines, important dates, manuscript templates, and further details about the editorial process will be announced here soon.",
+    "We look forward to bringing together the scientific contributions and advances presented during DD30."
+  ],
+  "dates": [
+    {
+      "milestone": "Call for contributions",
+      "date": "To be announced"
+    },
+    {
+      "milestone": "Manuscript submission opens",
+      "date": "To be announced"
+    },
+    {
+      "milestone": "Manuscript submission deadline",
+      "date": "To be announced"
+    },
+    {
+      "milestone": "Notification to authors",
+      "date": "To be announced"
+    },
+    {
+      "milestone": "Final manuscript submission",
+      "date": "To be announced"
+    },
+    {
+      "milestone": "Expected publication",
+      "date": "To be announced"
+    }
+  ],
+  "contact": {
+    "name": "DD30 Organizing Committee",
+    "email": "dd30colombia@unal.edu.co",
+    "website": "https://ingenieria.bogota.unal.edu.co/DD30/"
+  },
+  "banner": {
+    "src": "../assets/images/dd30-colleagues.jpg",
+    "alt": "Three conference participants together on the DD30 stage in Bogotá."
+  },
+  "gallery": [
+    {
+      "src": "../assets/images/dd30-presentation.jpg",
+      "alt": "Participants at a DD30 presentation.",
+      "caption": "Scientific exchange at DD30."
+    },
+    {
+      "src": "../assets/images/dd30-moment.jpg",
+      "alt": "A greeting on the conference stage at DD30.",
+      "caption": "Conference moments in Bogotá."
+    }
+  ],
+  "future_sections": [
+    {
+      "title": "Call for Contributions",
+      "enabled": false,
+      "paragraphs": [],
+      "links": []
+    },
+    {
+      "title": "Submission Guidelines",
+      "enabled": false,
+      "paragraphs": [],
+      "links": []
+    },
+    {
+      "title": "Manuscript Templates",
+      "enabled": false,
+      "paragraphs": [],
+      "links": []
+    },
+    {
+      "title": "Editorial Committee",
+      "enabled": false,
+      "paragraphs": [],
+      "links": []
+    },
+    {
+      "title": "Submission Portal",
+      "enabled": false,
+      "paragraphs": [],
+      "links": []
+    },
+    {
+      "title": "Review Process",
+      "enabled": false,
+      "paragraphs": [],
+      "links": []
+    },
+    {
+      "title": "Frequently Asked Questions",
+      "enabled": false,
+      "paragraphs": [],
+      "links": []
+    }
+  ]
+}
