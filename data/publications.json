@@ -32,6 +32,29 @@
     "bibtex": "@article{cuervo2027natural,\n  author = {Cuervo, O. Andrés and Galvis, Juan and Sarkis, Marcus},\n  title = {{Symmetric elliptic equation solvers via natural factorizations: Null and range space methods with Lagrange and Crouzeix-Raviart elements}},\n  journal = {Linear Algebra and its Applications},\n  year = {2027},\n  volume = {753},\n  pages = {299--323},\n  doi = {10.1016/j.laa.2026.09.012},\n  note = {Available online in 2026; assigned to the 2027 issue.}\n}"
   },
   {
+    "id": "galvis2026mapi3preface",
+    "title": "Third Colombian Conference on Applied and Industrial Mathematics (MAPI3): preface to the Special Issue",
+    "authors": "Galvis, Juan and Vázquez, Carlos",
+    "year": 2026,
+    "journal": "SeMA Journal",
+    "pages": "1--3",
+    "citation": "J. Galvis; C. Vázquez. Third Colombian Conference on Applied and Industrial Mathematics (MAPI3): preface to the Special Issue. SeMA Journal, 1–3 (2026).",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lbfc2joAAAAJ&sortby=pubdate&citation_for_view=lbfc2joAAAAJ:x21FZCSn4ZoC",
+    "source": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lbfc2joAAAAJ&sortby=pubdate&citation_for_view=lbfc2joAAAAJ:x21FZCSn4ZoC",
+    "status": "published",
+    "type": "Editorial",
+    "topics": [
+      "Applied mathematics"
+    ],
+    "links": [
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lbfc2joAAAAJ&sortby=pubdate&citation_for_view=lbfc2joAAAAJ:x21FZCSn4ZoC"
+      }
+    ],
+    "verification": "Bibliographic details supplied by the author on 2026-12-24; publisher page unavailable during verification."
+  },
+  {
     "id": "medina2026anomalies",
     "title": "Detection of Anomalies in Electricity Consumption Patterns Using Density-Based Clustering: A Hybrid PCA-HDBSCAN Approach Applied to Advanced Metering Data",
     "authors": "Medina González, Camilo and Galvis, Juan and Rosero-Garcia, Javier",
