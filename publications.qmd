@@ -530,5 +530,5 @@ description: Publications by Juan Galvis in multiscale methods, domain decomposi
   url = {https://sites.google.com/view/jgalvis/research/publications},
   note = {J. Galvis and M. Sarkis, Inf-sup for coupling Stokes–Darcy, In: XXV Iberian Latin American Congress in Computational Methods in Engineering, 2005, Recife. Proceedings of the XXV Iberian Latin American Congress in Computational Methods in Engineering, Recife, Brazil, 2004. Published by the Universidade Federal de Pernambuco, eds. Abimael Loula et al., 2004.}
 }</pre><button type="button" class="copy-bib">Copy BibTeX</button></details></article></div><p id="pub-empty" class="empty" hidden>No publications match these filters.</p>
-<p class="muted">Bibliographic records migrated from the previous academic website; source links are retained. Entries without independently verified publisher metadata retain their original citation. See the <a href="legacy.html">links archive</a> for the historical list.</p>
+
 ```

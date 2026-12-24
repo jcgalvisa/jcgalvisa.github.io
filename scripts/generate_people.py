@@ -46,7 +46,7 @@ def update():
             body+='<li><span class="date">'+str(record['year'])+'</span> · <strong>'+esc(record['name'])+'</strong> - '+esc(record['topic']+detail)+'</li>'
         body+='</ul></details>'
     body+='<p><a href="https://sites.google.com/view/jgalvis/research/students">Original supervision archive</a></p></section>'
-    body+='<section class="section" id="beyond-research"><h2>Beyond Research Initiatives</h2><p>Research-based educational initiatives that connect students with mathematical modeling and scientific simulation.</p>'
+    body+='<section class="section" id="beyond-research"><h2>Beyond Research Initiatives</h2><p>Research-based courses in mathematical modeling and scientific simulation.</p>'
     for initiative in data['beyond_research']:
         body+='<h3>'+esc(initiative['name'])+'</h3><p>In collaboration with '+esc(' and '.join(initiative['collaborators']))+'.</p>'
     body+='</section><p><a href="mailto:jcgalvisa@unal.edu.co">Research enquiries</a></p>'
