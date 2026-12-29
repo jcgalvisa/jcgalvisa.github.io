@@ -1,0 +1,98 @@
+---
+title: "Multiscale Methods: An Interactive Introduction"
+body-classes: multiscale-page
+description: "Explore high-contrast diffusion, multiscale finite elements and overlapping Schwarz with live numerical experiments."
+---
+
+```{=html}
+<link rel="stylesheet" href="assets/multiscale/lab.css?v=2">
+<div id="ml">
+<header><span class="eyebrow">Numerical experiments · Juan Galvis</span>
+<h1>Multiscale methods</h1>
+<p class="lead">A channel can be too thin to see on a coarse mesh and still control the flow. What information must a coarse space retain?</p>
+<nav><a href="#approximation">01 Approximation</a><a href="#construction">GMsFEM construction</a><a href="#schwarz">02 Domain decomposition</a><a href="#reference">MATLAB benchmarks</a><a href="#reading">References</a></nav></header>
+<section class="ml-grid">
+<div><h2>One medium, two questions</h2>
+<p>Consider a steady source in a square with zero pressure on its boundary. The conductivity is 1 in the matrix and η in the channels.</p>
+<math display="block"><mo>−</mo><mi>∇</mi><mo>·</mo><mo>(</mo><mi>κ</mi><mi>∇</mi><mi>u</mi><mo>)</mo><mo>=</mo><mn>1</mn><mo>,</mo><mspace width="1em"/><mi>u</mi><mo>=</mo><mn>0</mn><mtext> on </mtext><mo>∂</mo><mi>D</mi></math>
+<p>Start with η = 1. Then raise the contrast and compare the two experiments below. Can a small space represent the pressure? Can it speed up a fine-grid solve?</p>
+<div class="ml-controls"><label>Contrast η<select id="eta"><option>1</option><option>5</option><option>10</option><option>100</option><option selected>1000</option><option>10000</option><option>1000000</option></select></label>
+<label>Medium<select id="layout"><option value="all">Wavy network</option><option value="parallel">Disconnected parallel channels</option><option value="islands">Isolated inclusions</option><option value="split">Horizontal only</option><option value="cut">Cut through center</option></select></label>
+<button id="reset">Reset</button></div>
+<p class="muted">Live mesh: 6 × 6 coarse blocks, 10 × 10 fine cells per block. Each cell is split into two triangles.</p>
+<p id="status" role="status">Preparing the live experiment…</p></div>
+<figure><canvas id="medium" aria-label="Conductivity and coarse mesh. Choose a coarse node to inspect its neighborhood."></canvas><figcaption>Gold: κ = η · Navy: κ = 1. Select a node to outline its neighborhood.</figcaption></figure>
+</section>
+<section id="approximation"><span class="eyebrow">01 · Live experiment</span><h2>When does one basis function fall short?</h2>
+<p>Classical MsFEM extends a nodal trace harmonically inside each coarse element. It sees the channels, but one coefficient per node may not describe independent pressure variations along disconnected paths.</p>
+<div class="ml-controls"><label>Medium<select id="layoutMS"></select></label><label>Coarse node<select id="node"></select></label><label>Contrast η<select id="etaMS"></select></label><label>Compare with<select id="method"><option value="classic">Classical MsFEM</option><option value="spectral" selected>GMsFEM</option></select></label><label>Extra modes per patch · add <output id="extraValue">3</output><input type="range" id="extra" min="0" max="10" step="1" value="3"></label></div>
+<div class="ml-grid" id="livePair"><figure><figcaption>Fine FEM · 3,481 unknowns</figcaption><canvas id="fine" aria-label="Fine pressure"></canvas></figure><figure><figcaption id="approxLabel">Coarse approximation</figcaption><canvas id="approx" aria-label="Approximate pressure"></canvas></figure></div>
+<p id="errors" class="ml-result"></p>
+<p id="assemblyCheck" class="muted"></p>
+<p id="liveStatus" class="muted" role="status"></p>
+<p>Keep η fixed and switch between six parallel channels and 36 isolated inclusions. Both layouts assign κ = η to exactly 576 of the 3,600 fine cells (16%). The channels cross several coarse blocks; each inclusion lies inside one block. Select the central neighborhood (3, 3) and compare the small eigenvalues and the coarse dimension.</p>
+<h2 id="construction">How GMsFEM builds a coarse space</h2>
+<p>Imagine two conducting channels crossing the same neighborhood without touching. Pressure can be nearly constant along each channel yet differ between them. A single nodal amplitude cannot independently adjust those two values. The local eigenproblem looks for precisely these low-energy variations. <a href="#ref-gms">[1–2]</a></p>
+<h3>1 · Choose a neighborhood and a partition of unity</h3>
+<p>Select any coarse node. Its neighborhood ωᵢ contains the elements meeting there: four in the interior, two on an edge and one at a corner. The nodal weights χᵢ vanish outside their neighborhoods and sum to one. An alternative is to solve local harmonic problems on each coarse element with prescribed traces on its interfaces.</p>
+<h3>2 · Order the local modes by energy</h3>
+<p>Use the fine finite element space on ωᵢ. For every test function v in this space, find a nonzero ψ and a scalar λ satisfying</p>
+<math display="block"><msub><mi>a</mi><mi>i</mi></msub><mo>(</mo><mi>ψ</mi><mo>,</mo><mi>v</mi><mo>)</mo><mo>=</mo><mi>λ</mi><msub><mi>s</mi><mi>i</mi></msub><mo>(</mo><mi>ψ</mi><mo>,</mo><mi>v</mi><mo>)</mo></math>
+<math display="block"><msub><mi>a</mi><mi>i</mi></msub><mo>(</mo><mi>ψ</mi><mo>,</mo><mi>v</mi><mo>)</mo><mo>=</mo><msub><mo>∫</mo><msub><mi>ω</mi><mi>i</mi></msub></msub><mi>κ</mi><mo>∇</mo><mi>ψ</mi><mo>·</mo><mo>∇</mo><mi>v</mi><mspace width=".3em"/><mi>d</mi><mi>x</mi></math>
+<math display="block"><msub><mi>s</mi><mi>i</mi></msub><mo>(</mo><mi>ψ</mi><mo>,</mo><mi>v</mi><mo>)</mo><mo>=</mo><msub><mo>∫</mo><msub><mi>ω</mi><mi>i</mi></msub></msub><mover><mi>κ</mi><mo>~</mo></mover><mi>ψ</mi><mi>v</mi><mspace width=".3em"/><mi>d</mi><mi>x</mi></math>
+<p>The live experiment uses <strong>κ̃ = κ</strong>. Other constructions use weights involving the gradients of the partition functions. Impose zero trace on the part of ∂ωᵢ shared with ∂D and natural Neumann conditions elsewhere. For a connected interior patch the constant mode has eigenvalue zero. A patch touching ∂D need not have a constant first mode.</p>
+<h3>3 · Decide how many modes to retain</h3>
+<p>In this live example we sort the eigenvalues in increasing order. We take the first index kᵢ for which λᵢ,ₖ₊₁ − λᵢ,ₖ &gt; 2, then keep Lᵢ = kᵢ + add modes. This gap rule is a choice for this experiment, not a universal threshold. Green marks retained modes; gray marks omitted modes. Try increasing <strong>add</strong> and watch the first omitted eigenvalue change.</p>
+<div class="ml-controls"><label>Local eigenmode<select id="mode"></select></label><label>Show<select id="shape"><option value="ms">Harmonic basis</option><option value="linear">Coarse nodal hat · Rₘₛ</option><option value="eigen">Eigenvector</option><option value="basis">Weighted basis χψ</option></select></label><button id="rotate">3D view</button></div>
+<div class="ml-grid"><figure><figcaption id="patchLabel">Local field</figcaption><canvas id="patch" aria-label="Local field. Drag in 3D to rotate."></canvas></figure><figure><figcaption>First twenty local eigenvalues</figcaption><canvas id="spectrum" aria-label="Local eigenvalue plot"></canvas></figure></div>
+<p id="eigeninfo"></p><p id="selection" class="ml-result"></p>
+<h3>4 · Turn local modes into global basis functions</h3>
+<p>Switch from <strong>Eigenvector</strong> to <strong>Weighted basis χψ</strong> without changing the mode. The product tapers to zero on the interior edge of the patch, so we can extend it by zero outside. On the global boundary the eigenvector itself vanishes. In the discrete calculation we multiply nodal values and interpolate on the fine triangles.</p>
+<p>For each product χᵢψᵢ,ⱼ, divide by its signed value at a fine node where the absolute value is largest. This fixes both the sign and the scale of the stored basis, without changing the eigenvector or the coarse space.</p>
+<math display="block"><mi>max</mi><msub><mi>Φ</mi><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow></msub><mo>=</mo><mi>max</mi><mo>|</mo><msub><mi>Φ</mi><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow></msub><mo>|</mo><mo>=</mo><mn>1</mn><mo>,</mo><mspace width=".5em"/><mn>1</mn><mo>≤</mo><mi>j</mi><mo>≤</mo><msub><mi>L</mi><mi>i</mi></msub></math>
+<p>The coarse space is the span of all these functions. Its dimension is the sum of the local counts. The coefficients are Galerkin amplitudes, not generally local averages of pressure.</p>
+<h3>5 · Assemble and solve the reduced system</h3>
+<p>Let A and b be the fine stiffness matrix and load vector. For approximation, each column of R<sub>GMs</sub> contains the fine nodal values of one retained basis function Φ. The matrix R<sub>Ms</sub> contains only the ordinary coarse nodal hats for the linear preconditioner, one per interior node, without spectral enrichment or harmonic extension. Both matrices map coarse coefficients to fine nodal values. Solve for the coarse coefficients c, then reconstruct the pressure on the fine grid:</p>
+<math display="block"><mo>(</mo><msup><msub><mi>R</mi><mtext>GMs</mtext></msub><mi>T</mi></msup><mi>A</mi><msub><mi>R</mi><mtext>GMs</mtext></msub><mo>)</mo><mi>c</mi><mo>=</mo><msup><msub><mi>R</mi><mtext>GMs</mtext></msub><mi>T</mi></msup><mi>b</mi><mo>,</mo><mspace width="1em"/><msub><mi>u</mi><mtext>ms</mtext></msub><mo>=</mo><msub><mi>R</mi><mtext>GMs</mtext></msub><mi>c</mi></math>
+<p>In restriction notation, R₀ = R<sub>GMs</sub>ᵀ. Each row of R₀ is a normalized basis function. For each choice of modes we assemble A₀ = R₀AR₀ᵀ and b₀ = R₀b, solve A₀c = b₀ and reconstruct uₘₛ = R₀ᵀc. The coarse residual checks this solve; the energy error measures how well the space represents the fine solution.</p>
+<p>Compare the two methods above using the relative energy error ‖uₕ − uₘₛ‖<sub>A</sub> / ‖uₕ‖<sub>A</sub>, where ‖v‖<sub>A</sub>² = vᵀAv. The local eigenvectors are orthonormal in the weighted mass inner product. Their signs are arbitrary, so compare shapes rather than signs.</p>
+</section>
+<section id="schwarz"><span class="eyebrow">02 · Live experiment</span><h2>Can local modes accelerate the solver?</h2>
+<p>Here the unknown is still the fine-grid solution. Each overlapping neighborhood solves a local Dirichlet problem. Step through the sum of these corrections for the initial residual, then add a global coarse correction.</p>
+<div class="ml-controls"><label>Medium<select id="layoutDD"></select></label><label>Contrast η<select id="etaDD"></select></label><label>Local solves · <output id="stepValue">1</output> / 25<input type="range" id="step" min="0" max="25" value="1"></label><label><input type="checkbox" id="coarse"> Add linear coarse correction</label><button id="play">Play</button></div>
+<div class="ml-grid"><figure><figcaption>Sum of corrections · first PCG step, before scaling</figcaption><canvas id="sum" aria-label="Cumulative corrections"></canvas></figure><figure><figcaption>Selected spectral bases per neighborhood</figcaption><canvas id="map" aria-label="Number of retained modes"></canvas></figure></div>
+<h3>One level versus two levels</h3>
+<p>Local corrections alone cannot easily transmit information across the domain. Compare three choices for the coarse correction. The spectral coarse space uses only interior-node neighborhoods. <a href="#ref-dd">[3–5]</a></p>
+<math display="block"><msup><mi>M</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>=</mo><msub><mi>R</mi><mtext>GMs</mtext></msub><msup><mrow><mo>(</mo><msup><msub><mi>R</mi><mtext>GMs</mtext></msub><mi>T</mi></msup><mi>A</mi><msub><mi>R</mi><mtext>GMs</mtext></msub><mo>)</mo></mrow><mrow><mo>−</mo><mn>1</mn></mrow></msup><msup><msub><mi>R</mi><mtext>GMs</mtext></msub><mi>T</mi></msup><mo>+</mo><munder><mo>∑</mo><mi>i</mi></munder><msubsup><mi>R</mi><mi>i</mi><mi>T</mi></msubsup><msubsup><mi>A</mi><mi>i</mi><mrow><mo>−</mo><mn>1</mn></mrow></msubsup><msub><mi>R</mi><mi>i</mi></msub></math>
+<p>Here Rᵢ restricts to the free nodes of a patch and Aᵢ = RᵢARᵢᵀ. The first term is the coarse correction; omit it for one-level Schwarz. For the <strong>Linear</strong> curve, replace R<sub>GMs</sub> by R<sub>Ms</sub> in that term. The <strong>MsFEM</strong> curve uses harmonic extensions instead. Under the stability and overlap assumptions of the spectral theory, the condition bound depends on the smallest first omitted eigenvalue Λ = minᵢ λᵢ,ₗᵢ₊₁ through a factor 1 + 1/Λ. A gap alone does not guarantee a contrast-independent bound.</p>
+<canvas id="curves" aria-label="PCG relative residuals versus iteration on logarithmic scale"></canvas>
+<div class="ml-table"><table><thead><tr><th>Preconditioner</th><th>Iterations</th><th>Estimated condition</th><th>Final relative residual</th></tr></thead><tbody id="stats"></tbody></table></div>
+<p class="muted">PCG target: 10⁻⁶. The condition estimates come from the PCG recurrence. The final residual is recomputed from the solution.</p>
+<p><strong>Why the partitions differ.</strong> GMsFEM approximation uses neighborhoods of all coarse nodes, including boundary nodes. Preconditioning uses only neighborhoods of interior coarse nodes. The two partitions of unity are therefore different.</p>
+</section>
+<section id="reference"><span class="eyebrow">Precomputed · GMSFEM_MCH_v2</span><h2>MATLAB benchmarks</h2>
+<p>These are saved results, not a live solve. The saved conductivity mask has 240 × 240 cells; pressure fields are displayed on 121 × 121 nodes. The coarse grids have 12 × 12 blocks. The live experiment samples the same channel geometry on a smaller grid.</p>
+<div class="ml-controls"><label>Contrast η<select id="saved"><option>1</option><option>1000</option><option selected>1000000</option><option>100000000</option></select></label></div>
+<div class="ml-grid"><figure><figcaption>Original conductivity</figcaption><canvas id="original" aria-label="Original channel network"></canvas></figure><figure><figcaption>Two-level Schwarz · DIVAGRADT</figcaption><canvas id="savedCurves" aria-label="Saved PCG curves"></canvas></figure></div>
+<div class="ml-table"><table><thead><tr><th>Coarse space</th><th>Iterations</th><th>Estimated condition</th><th>Final relative residual</th></tr></thead><tbody id="savedStats"></tbody></table></div>
+<p id="savedErrors"></p>
+<div class="ml-grid" id="savedFields"><figure><figcaption>Fine reference</figcaption><canvas id="savedFine" aria-label="MATLAB fine field"></canvas></figure><figure><figcaption>Adaptive GMsFEM · add = 0</figcaption><canvas id="savedApprox" aria-label="MATLAB GMsFEM field"></canvas></figure></div>
+<p class="muted">The approximation uses all coarse nodes, including boundary nodes. The preconditioner uses only interior coarse nodes, so the partitions of unity differ.</p>
+<p>The MATLAB codes are available on request.</p>
+<p><a href="research.html#multiscale">Research and references</a> · <a href="software.html">Software &amp; resources</a></p>
+</section>
+<section id="reading"><h2>References · Spectral coarse spaces and GMsFEM</h2>
+<ol>
+<li id="ref-gms">Y. Efendiev, J. Galvis and T. Y. Hou. <a href="https://doi.org/10.1016/j.jcp.2013.04.045">Generalized multiscale finite element methods (GMsFEM)</a>. <em>Journal of Computational Physics</em> 251 (2013), 116–135.</li>
+<li>Y. Efendiev, J. Galvis and X.-H. Wu. <a href="https://doi.org/10.1016/j.jcp.2010.09.026">Multiscale finite element methods for high-contrast problems using local spectral basis functions</a>. <em>Journal of Computational Physics</em> 230 (2011), 937–955.</li>
+<li id="ref-dd">J. Galvis and Y. Efendiev. <a href="https://doi.org/10.1137/090751190">Domain decomposition preconditioners for multiscale flows in high-contrast media</a>. <em>Multiscale Modeling &amp; Simulation</em> 8 (2010), 1461–1483.</li>
+<li>J. Galvis and Y. Efendiev. <a href="https://doi.org/10.1137/100790112">Domain decomposition preconditioners for multiscale flows in high-contrast media: Reduced dimension coarse spaces</a>. <em>Multiscale Modeling &amp; Simulation</em> 8 (2010), 1621–1644.</li>
+<li>Y. Efendiev, J. Galvis, R. Lazarov and J. Willems. <a href="https://doi.org/10.1051/m2an/2011073">Robust domain decomposition preconditioners for abstract symmetric positive definite bilinear forms</a>. <em>ESAIM: M2AN</em> 46 (2012), 1175–1199.</li>
+<li>Y. Efendiev and T. Y. Hou. <em>Multiscale Finite Element Methods: Theory and Applications</em>. Springer, 2009.</li>
+<li>E. T. Chung, Y. Efendiev and T. Y. Hou. <em>Multiscale Model Reduction: Multiscale Finite Element Methods and Their Generalizations</em>. Springer, 2023.</li>
+<li>A. Toselli and O. Widlund. <em>Domain Decomposition Methods — Algorithms and Theory</em>. Springer, 2005.</li>
+</ol>
+</section>
+</div>
+<script src="assets/multiscale/lab.js" defer></script>
+```

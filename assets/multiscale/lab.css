@@ -1,0 +1,39 @@
+/* Allow the Quarto grid item and experiment controls to shrink on mobile. */
+.multiscale-page #quarto-content main{min-width:0;width:100%;max-width:1120px}
+#ml{min-width:0;width:100%}
+#ml .ml-grid > *,#ml .ml-controls > *{min-width:0}
+#ml select{max-width:100%}
+#ml{max-width:1100px;margin:auto;line-height:1.56}
+#ml header{padding-bottom:2rem}
+#ml nav,#ml .ml-controls{display:flex;gap:1rem;flex-wrap:wrap;align-items:end}
+#ml nav a{font-size:.95rem;font-weight:650}
+#ml section{padding:2.3rem 0;border-top:1px solid #d9e0df;scroll-margin-top:5rem}
+#ml h2{margin:.3em 0 .6em;font-size:clamp(1.75rem,3vw,2.55rem)}
+#ml h3{margin:1.8rem 0 .5rem}
+#ml math{font-size:1.3em;margin:1.4rem 0}
+#ml .ml-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+#ml .ml-controls{margin:1.4rem 0;padding:1rem;background:#e9f2ee;border-radius:5px}
+#ml label{font-size:.85rem;font-weight:600;display:grid;gap:4px}
+#ml label:has([type=checkbox]){display:flex;align-items:center;align-self:center}
+#ml button,#ml select{border:1px solid #6b958e;border-radius:4px;background:white;color:#142d42;font:inherit;padding:.55rem .75rem;min-height:42px}
+#ml button{color:white;background:#14665f;cursor:pointer;font-size:.9rem}
+#ml input{accent-color:#14665f;max-width:100%;height:30px}
+#ml canvas{display:block;width:100%;aspect-ratio:1;max-height:440px;background:#fff;border:1px solid #d9e0df}
+#ml #medium{cursor:crosshair}
+#ml #patch{touch-action:pan-y}
+#ml #curves,#ml #savedCurves{aspect-ratio:1.65;min-height:270px}
+#ml figcaption{font-size:.94rem;font-weight:600;margin:0 0 .5rem}
+#ml .ml-scale{display:flex;align-items:center;justify-content:center;gap:.75rem;margin:1rem auto;font-size:.85rem}
+#ml .ml-scale div{width:35%;height:14px;background:linear-gradient(90deg,#173f77,#20918c,#7cc45f,#f6d241,#be312b)}
+#ml .ml-scale{gap:7px;font-variant-numeric:tabular-nums;flex-wrap:wrap}
+#ml .ml-scale div{flex:1 1 60px;max-width:320px;border:1px solid #637e81;border-radius:2px}
+#ml #construction,#ml #ref-gms,#ml #ref-dd{scroll-margin-top:5rem}
+#ml #reading li{margin-bottom:1em}
+#ml math{max-width:100%;overflow-x:auto}
+#ml .ml-result,#ml #status{color:#14665f;font-weight:600}
+#ml details{padding:1rem 0;border-top:1px solid #d9e0df}
+#ml summary{cursor:pointer;font-weight:600}
+#ml .ml-table{overflow:auto;font-size:.92rem}
+#ml td,#ml th{padding:.65rem}
+#ml .ml-table td:not(:first-child){font-variant-numeric:tabular-nums}
+@media(max-width:740px){#ml .ml-grid{grid-template-columns:1fr}#ml .ml-controls{gap:.65rem}#ml label{max-width:100%}#ml .ml-table{font-size:.8rem}#ml td,#ml th{padding:.4rem}#ml canvas{max-height:none}}
